@@ -1,0 +1,32 @@
+ADD_XY_DISLOCATION                  (double)x    (double)y   (double)radius     
+                                                 (optional line) FROM_Z_TO_Z          (double)bot_z       (double)top_z
+                                                 (optional line) ANGLE_XZ_ANGLE_YZ    (double)angle_xz    (double)angle_yz
+                                                 
+ADD_XZ_DISLOCATION                  (double)x    (double)z   (double)radius     
+                                                 (optional line) FROM_Y_TO_Y          (double)bot_y       (double)top_y
+                                                 (optional line) ANGLE_XY_ANGLE_ZY    (double)angle_xz    (double)angle_yz
+                                                 
+ADD_YZ_DISLOCATION                  (double)y    (double)z   (double)radius     
+                                                 (optional line) FROM_X_TO_X          (double)bot_x       (double)top_x
+                                                 (optional line) ANGLE_YX_ANGLE_ZX    (double)angle_yx    (double)angle_zx
+                                                 
+ADD_CUBE                            (double)x    (double)y    (double)z    (double)side       
+REMOVE_CUBE                         (double)x    (double)y    (double)z    (double)side
+DEFINE_INSOLUBLE_CUBE               (double)x    (double)y    (double)z    (double)side
+
+ADD_SPHERE                          (double)x    (double)y    (double)z    (double)radius 
+REMOVE_SPHERE                       (double)x    (double)y    (double)z    (double)radius 
+DEFINE_INSOLUBLE_SPHERE             (double)x    (double)y    (double)z    (double)radius 
+
+ADD_ELLIPSOID                       (double)x    (double)y    (double)z    (double)radiusx     (double)radiusy    (double)radiusz
+REMOVE_ELLIPSOID                    (double)x    (double)y    (double)z    (double)radiusx     (double)radiusy    (double)radiusz
+DEFINE_INSOLUBLE_ELLIPSOID          (double)x    (double)y    (double)z    (double)radiusx     (double)radiusy    (double)radiusz
+
+ADD_GENERAL_ELLIPSOID               (double)A    (double)B    (double)C    (double)D    (double)E   (double)F   (double)G   (double)H   (double)J   (double)K     --Ax^2+By^2+Cz^2+Dxy+Exz+Fyz+Gx+Hy+Jz+K<1 
+REMOVE_GENERAL_ELLIPSOID            (double)A    (double)B    (double)C    (double)D    (double)E   (double)F   (double)G   (double)H   (double)J   (double)K     --Ax^2+By^2+Cz^2+Dxy+Exz+Fyz+Gx+Hy+Jz+K<1
+DEFINE_INSOLUBLE_GENERAL_ELLIPSOID  (double)A    (double)B    (double)C    (double)D    (double)E   (double)F   (double)G   (double)H   (double)J   (double)K     --Ax^2+By^2+Cz^2+Dxy+Exz+Fyz+Gx+Hy+Jz+K<1
+
+DEFINE_INSOLUBLE_PLANE              (double)A    (double)B    (double)C    (double)D   (double)distance
+DEFINE_SOLUBLE_PLANE                (double)A    (double)B    (double)C    (double)D   (double)distance  DUPLICADO!!
+REMOVE_PLANE                        (double)A    (double)B    (double)C    (double)D   (double)distance
+ADD_PLANE                           (double)A    (doubl
