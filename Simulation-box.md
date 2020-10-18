@@ -1,10 +1,10 @@
-DIMENSION_A                        (int)				--(**)
-DIMENSION_B                        (int)				--(**)
-DIMENSION_C                        (int)				--(**)
+    DIMENSION_A                        (int)				--(**)
+    DIMENSION_B                        (int)				--(**)
+    DIMENSION_C                        (int)				--(**)
 
-CELL_A                             (double)				--(**)
-CELL_B                             (double)				--(**)
-CELL_C                             (double)				--(**)
+    CELL_A                             (double)				--(**)
+    CELL_B                             (double)				--(**)
+    CELL_C                             (double)				--(**)
 
 CELL_ALPHA                         (double)				--(**)
 CELL_BETA                          (double)				--(**)
