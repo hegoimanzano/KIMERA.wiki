@@ -1,5 +1,6 @@
 From dissolution theory, we know that dislocations play a key role in the dissolution rate and dissolution mechanism. In KIMERA, the dislocations are represented as...
 Dislocations can be set in the xy, xz, or yz planes.
+
 For each dislocation, the position in the surface must be given, and the radius.
 Two optional lines control the length of the dislocation, where does it start and where does it end (which must be the surface or another dislocation)
 
@@ -8,8 +9,8 @@ Two optional lines control the length of the dislocation, where does it start an
     (optional line) ANGLE_XZ_ANGLE_YZ    (double)angle_xz    (double)angle_yz
                                                  
     ADD_XZ_DISLOCATION                  (double)x    (double)z   (double)radius     
-                                                 (optional line) FROM_Y_TO_Y          (double)bot_y       (double)top_y
-                                                 (optional line) ANGLE_XY_ANGLE_ZY    (double)angle_xz    (double)angle_yz
+    (optional line) FROM_Y_TO_Y          (double)bot_y       (double)top_y
+    (optional line) ANGLE_XY_ANGLE_ZY    (double)angle_xz    (double)angle_yz
                                                  
     ADD_YZ_DISLOCATION                  (double)y    (double)z   (double)radius     
                                                  (optional line) FROM_X_TO_X          (double)bot_x       (double)top_x
