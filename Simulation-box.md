@@ -14,6 +14,8 @@ Then, inside the box, the uni cell is defined. The unit cell can
     CELL_BETA                          (double)				--(**)
     CELL_GAMMA                         (double)				--(**)
 
+The positions of the different sites within the cell can be specified directly in the input file (useful in simple cases like the Kossel crystal), or they can be read from 
+
 POSITION                           (text)element       (double)x        (double)y        (double)z      (double)occupancy			--(***)
 
 
