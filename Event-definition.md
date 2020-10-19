@@ -1,11 +1,14 @@
----One (or more, but usually one) DEFINE_DISSOLUTION_EVENT command for each target_atom_type
+One (or more, but usually one) DEFINE_DISSOLUTION_EVENT command for each target_atom_type
 
-DEFINE_DISSOLUTION_EVENT            (text)target_atom_type                    ---At least one of the following "Neighbour" commands is compulsary for running a simulation. It is possible to repeat commands as much as needed. Each "Neighbour" command adds its contribution to the total energy barrier.
-                                                 
-                                                 (optional line) NEIGHBOUR                    (text)target_neighbour_type   (double)distance_to_neighbour       (double)ED_in_KT_units       (double)EP_in_KT_units        (int)neighbours_to_bulk          
- 
-                                                 (optional line) NEIGHBOUR_LINKED             (text)target_neighbour_type   (double)distance_to_neighbour       LINK  (text)target_linked_type    (double)distance_from_origin_to_linked    (double)distance_from_neighbour_to_linked
-                                                                                                                                                                LINK  (text)target_linked_type    (double)distance_from_origin_to_linked    (double)distance_from_neighbour_to_linked
+
+
+At least one of the following "Neighbour" commands is compulsary for running a simulation. It is possible to repeat commands as much as needed. Each "Neighbour" command adds its contribution to the total energy barrier.
+
+    DEFINE_DISSOLUTION_EVENT     (text)target_atom_type                   
+    NEIGHBOUR                    (text)target_neighbour_type   (double)distance_to_neighbour       (double)ED_in_KT_units    (double)EP_in_KT_units        (int)neighbours_to_bulk          
+    NEIGHBOUR_LINKED             (text)target_neighbour_type   (double)distance_to_neighbour       
+    1. LINK                      (text)target_linked_type      (double)distance_from_origin_to_linked    (double)distance_from_neighbour_to_linked
+    2. LINK                      (text)target_linked_type      (double)distance_from_origin_to_linked    (double)distance_from_neighbour_to_linked
                                                                                                                                                                 LINK  ........................    ......................................    .........................................    (double)ED_in_KT_units       (double)EP_in_KT_units      (int)neighbours_to_bulk
                                                                                                                                                                 
                                                  (optional line) NEIGHBOUR_LINKED_DISSOLVED   (text)target_neighbour_type   (double)distance_to_neighbour       LINK  (text)target_linked_type    (double)distance_from_origin_to_linked    (double)distance_from_neighbour_to_linked
