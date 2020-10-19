@@ -14,6 +14,9 @@ Then, inside the box, the uni cell is defined. The unit cell can
     CELL_BETA                          (double)				--(**)
     CELL_GAMMA                         (double)				--(**)
 
+Normally, dissolution simulations are done in slab models to mimic macroscopic surfaces, i.e. with periodic boundary conditions in x and y, making the reactive surface perpendicular to the z axis. In other cases we may want to simulate particles, and no Nevertheless, if part KIMERA is flexible,
+
+
 The positions of the different sites within the cell can be specified directly in the input file, useful in simple cases like the Kossel crystal:
 
     POSITION         (text)element       (double)x   (double)y   (double)z    (double)occupancy --(***)
