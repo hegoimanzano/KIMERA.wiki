@@ -16,24 +16,25 @@ Two optional lines control the length of the dislocation, where does it start an
     (optional line) FROM_X_TO_X          (double)bot_x       (double)top_x
     (optional line) ANGLE_YX_ANGLE_ZX    (double)angle_yx    (double)angle_zx
   
-                                               
-ADD_CUBE                            (double)x    (double)y    (double)z    (double)side       
-REMOVE_CUBE                         (double)x    (double)y    (double)z    (double)side
-DEFINE_INSOLUBLE_CUBE               (double)x    (double)y    (double)z    (double)side
+Several shapes                                             
+    
+    ADD_CUBE                            (double)x    (double)y    (double)z    (double)side       
+    REMOVE_CUBE                         (double)x    (double)y    (double)z    (double)side
+    DEFINE_INSOLUBLE_CUBE               (double)x    (double)y    (double)z    (double)side
 
-ADD_SPHERE                          (double)x    (double)y    (double)z    (double)radius 
-REMOVE_SPHERE                       (double)x    (double)y    (double)z    (double)radius 
-DEFINE_INSOLUBLE_SPHERE             (double)x    (double)y    (double)z    (double)radius 
+    ADD_SPHERE                          (double)x    (double)y    (double)z    (double)radius 
+    REMOVE_SPHERE                       (double)x    (double)y    (double)z    (double)radius 
+    DEFINE_INSOLUBLE_SPHERE             (double)x    (double)y    (double)z    (double)radius 
 
-ADD_ELLIPSOID                       (double)x    (double)y    (double)z    (double)radiusx     (double)radiusy    (double)radiusz
-REMOVE_ELLIPSOID                    (double)x    (double)y    (double)z    (double)radiusx     (double)radiusy    (double)radiusz
-DEFINE_INSOLUBLE_ELLIPSOID          (double)x    (double)y    (double)z    (double)radiusx     (double)radiusy    (double)radiusz
+    ADD_ELLIPSOID                       (double)x    (double)y    (double)z    (double)radiusx     (double)radiusy    (double)radiusz
+    REMOVE_ELLIPSOID                    (double)x    (double)y    (double)z    (double)radiusx     (double)radiusy    (double)radiusz
+    DEFINE_INSOLUBLE_ELLIPSOID          (double)x    (double)y    (double)z    (double)radiusx     (double)radiusy    (double)radiusz
 
-ADD_GENERAL_ELLIPSOID               (double)A    (double)B    (double)C    (double)D    (double)E   (double)F   (double)G   (double)H   (double)J   (double)K     --Ax^2+By^2+Cz^2+Dxy+Exz+Fyz+Gx+Hy+Jz+K<1 
-REMOVE_GENERAL_ELLIPSOID            (double)A    (double)B    (double)C    (double)D    (double)E   (double)F   (double)G   (double)H   (double)J   (double)K     --Ax^2+By^2+Cz^2+Dxy+Exz+Fyz+Gx+Hy+Jz+K<1
-DEFINE_INSOLUBLE_GENERAL_ELLIPSOID  (double)A    (double)B    (double)C    (double)D    (double)E   (double)F   (double)G   (double)H   (double)J   (double)K     --Ax^2+By^2+Cz^2+Dxy+Exz+Fyz+Gx+Hy+Jz+K<1
+    ADD_GENERAL_ELLIPSOID               (double)A    (double)B    (double)C    (double)D    (double)E   (double)F   (double)G   (double)H   (double)J   (double)K     --Ax^2+By^2+Cz^2+Dxy+Exz+Fyz+Gx+Hy+Jz+K<1 
+    REMOVE_GENERAL_ELLIPSOID            (double)A    (double)B    (double)C    (double)D    (double)E   (double)F   (double)G   (double)H   (double)J   (double)K     --Ax^2+By^2+Cz^2+Dxy+Exz+Fyz+Gx+Hy+Jz+K<1
+    DEFINE_INSOLUBLE_GENERAL_ELLIPSOID  (double)A    (double)B    (double)C    (double)D    (double)E   (double)F   (double)G   (double)H   (double)J   (double)K     --Ax^2+By^2+Cz^2+Dxy+Exz+Fyz+Gx+Hy+Jz+K<1
 
-DEFINE_INSOLUBLE_PLANE              (double)A    (double)B    (double)C    (double)D   (double)distance
-DEFINE_SOLUBLE_PLANE                (double)A    (double)B    (double)C    (double)D   (double)distance  DUPLICADO!!
-REMOVE_PLANE                        (double)A    (double)B    (double)C    (double)D   (double)distance
-ADD_PLANE                           (double)A    (doubl
+    DEFINE_INSOLUBLE_PLANE              (double)A    (double)B    (double)C    (double)D   (double)distance
+    DEFINE_SOLUBLE_PLANE                (double)A    (double)B    (double)C    (double)D   (double)distance  DUPLICADO!!
+    REMOVE_PLANE                        (double)A    (double)B    (double)C    (double)D   (double)distance
+    ADD_PLANE                           (double)A    (doubl
