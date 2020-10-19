@@ -1,6 +1,8 @@
-DELTA_G*                            (double)          --(*)
-DISSOLUTION_FUNDAMENTAL_FREQUENCY   (double)          --(*)
-PRECIPITATION_FUNDAMENTAL_FREQUENCY (double)          --(*)
+FSAfg
+ 
+     DELTA_G*                            (double)          --(*)
+     DISSOLUTION_FUNDAMENTAL_FREQUENCY   (double)          --(*)
+     PRECIPITATION_FUNDAMENTAL_FREQUENCY (double)          --(*)
 
 TARGET_TIME                         (double)              ---TARGET_TIME & ESTIMATE_TIME & TARGET_STEP incompatible---          --(*)
 ESTIMATE_TIME					--(*)
