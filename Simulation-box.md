@@ -16,7 +16,7 @@ Then, inside the box, the uni cell is defined. The unit cell can
 
 The positions of the different sites within the cell can be specified directly in the input file, useful in simple cases like the Kossel crystal:
 
-    POSITION             (text)element       (double)x        (double)y        (double)z      (double)occupancy --(***)
+    POSITION             (text)element       (double)x      (double)y      (double)z    (double)occupancy --(***)
 
 The positions can also be read from external files with a simple xyz format (useful to load experimental crystal structures), or with the KIMERA format (to restart jobs or perform multiple simulations with different conditions on the same structure):    
 
