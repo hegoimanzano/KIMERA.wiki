@@ -4,17 +4,17 @@ Dislocations can be set in the xy, xz, or yz planes.
 For each dislocation, the position in the surface must be given, and the radius.
 Two optional lines control the length of the dislocation, where does it start and where does it end (which must be the surface or another dislocation)
 
-    ADD_XY_DISLOCATION                  (double)x    (double)y   (double)radius     
+    ADD_XY_DISLOCATION                   (double)x    (double)y   (double)radius     
     (optional line) FROM_Z_TO_Z          (double)bot_z       (double)top_z 
     (optional line) ANGLE_XZ_ANGLE_YZ    (double)angle_xz    (double)angle_yz
                                                  
-    ADD_XZ_DISLOCATION                  (double)x    (double)z   (double)radius     
+    ADD_XZ_DISLOCATION                   (double)x    (double)z   (double)radius     
     (optional line) FROM_Y_TO_Y          (double)bot_y       (double)top_y
     (optional line) ANGLE_XY_ANGLE_ZY    (double)angle_xz    (double)angle_yz
                                                  
-    ADD_YZ_DISLOCATION                  (double)y    (double)z   (double)radius     
-                                                 (optional line) FROM_X_TO_X          (double)bot_x       (double)top_x
-                                                 (optional line) ANGLE_YX_ANGLE_ZX    (double)angle_yx    (double)angle_zx
+    ADD_YZ_DISLOCATION                   (double)y    (double)z   (double)radius     
+    (optional line) FROM_X_TO_X          (double)bot_x       (double)top_x
+    (optional line) ANGLE_YX_ANGLE_ZX    (double)angle_yx    (double)angle_zx
   
                                                
 ADD_CUBE                            (double)x    (double)y    (double)z    (double)side       
