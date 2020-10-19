@@ -4,33 +4,44 @@ FSAfg
      DISSOLUTION_FUNDAMENTAL_FREQUENCY   (double)          --(*)
      PRECIPITATION_FUNDAMENTAL_FREQUENCY (double)          --(*)
 
-TARGET_TIME                         (double)              ---TARGET_TIME & ESTIMATE_TIME & TARGET_STEP incompatible---          --(*)
-ESTIMATE_TIME					--(*)
-TARGET_STEP					    --(*)
+Simulation time. The following three commands are incompatible
 
-PERIODICITY                         (optional)A  (optional)B  (optional)C
+     TARGET_TIME                         (double)           --(*)
+     ESTIMATE_TIME					    --(*)
+     TARGET_STEP					    --(*)
 
-DISTANCE_ACCURACY                   (double)                 --- distance threshold to group neighbours in a sligh diferent distance. Initial value 0.0001
+This command will be moved to CELL
 
-ACCURACY                            (double)                 ---only for unstucking simulations. the higher the number, the higher accuracy--  OBSOLETO       --(*)
+     PERIODICITY                         (optional)A  (optional)B  (optional)C
 
-PARALLELIZE_SIMULATION              (int)cores             --(*)          
+This command will be moved to CELL. Initial value 0.0001
 
-LINEAL_SEARCH                                              --(*)
+     DISTANCE_ACCURACY                   (double)                 --- distance threshold to group neighbours in a sligh diferent distance. 
 
-INITIAL_KIMERA_STATE
-FINAL_KIMERA_STATE                                         --(*)
+An deprecated command that I might remove
 
-SEED_BOX                            (int)                  
-SEED_SIMULATION                     (int)                   ---PARALLELIZE_SIMULATION & SEED_SIMULATION incompatible---     --(*)
+     ACCURACY                            (double)                 ---only for unstucking simulations. the higher the number, the higher accuracy--  OBSOLETO       --(*)
 
-DATA_ANALYSIS                       (int)                   --(*)
-MEAN_DISSOLVED_ANALYSIS             (int)                   --(*)
-LAYER_ANALYSIS                      (optional)A   (optional)B  (optional)C  (int)       --(*)
+Simulation in paralel and other "Control" parameters. This are not physical parameters. I will put them in 2 sections
 
-BOX_FRAMES                          (int)                    --(*)
-SURFACE_FRAMES                      (int)                    --(*)
+    PARALLELIZE_SIMULATION              (int)cores             --(*)          
+    LINEAL_SEARCH                                              --(*)
+    SEED_BOX                            (int)                  
+    SEED_SIMULATION                     (int)                   ---PARALLELIZE_SIMULATION & SEED_SIMULATION incompatible---     --(*)
 
-SET_MASS                           (text)element       (double)mass           -- atomic mass units (a)            --(*)
+OUTPUT control, another section
 
-WORK_NAME                           (text)                   --(*)
+    INITIAL_KIMERA_STATE
+    FINAL_KIMERA_STATE                                         --(*)
+
+
+    DATA_ANALYSIS                       (int)                   --(*)
+    MEAN_DISSOLVED_ANALYSIS             (int)                   --(*)
+    LAYER_ANALYSIS                      (optional)A   (optional)B  (optional)C  (int)       --(*)
+
+    BOX_FRAMES                          (int)                    --(*)
+    SURFACE_FRAMES                      (int)                    --(*)
+
+    SET_MASS                           (text)element       (double)mass           -- atomic mass units (a)            --(*)
+
+    WORK_NAME                           (text)                   --(*)
