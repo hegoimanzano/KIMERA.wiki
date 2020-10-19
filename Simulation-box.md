@@ -14,10 +14,11 @@ Then, inside the box, the uni cell is defined. The unit cell can
     CELL_BETA                          (double)				--(**)
     CELL_GAMMA                         (double)				--(**)
 
-The positions of the different sites within the cell can be specified directly in the input file (useful in simple cases like the Kossel crystal), or they can be read from 
+The positions of the different sites within the cell can be specified directly in the input file, useful in simple cases like the Kossel crystal:
 
-POSITION                           (text)element       (double)x        (double)y        (double)z      (double)occupancy			--(***)
+    POSITION                           (text)element       (double)x        (double)y        (double)z      (double)occupancy --(***)
 
+The positions can also be read from external files with a simple xyz format (useful to load experimental crystal structures), or with the KIMERA format (to restart jobs or perform multiple simulations with different conditions on the same structure):    
 
     READ_POSITIONS_FROM_XYZ_FILE       (text)path_xyz_file
     READ_SYSTEM_FROM_KIMERA_FILE       (text)path_kimera_file
