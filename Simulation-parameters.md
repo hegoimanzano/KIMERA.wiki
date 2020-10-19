@@ -10,14 +10,6 @@ Simulation time. The following three commands are incompatible
      ESTIMATE_TIME					    --(*)
      TARGET_STEP					    --(*)
 
-This command will be moved to CELL
-
-     PERIODICITY                         (optional)A  (optional)B  (optional)C
-
-This command will be moved to CELL. Initial value 0.0001
-
-     DISTANCE_ACCURACY                   (double)                 --- distance threshold to group neighbours in a sligh diferent distance. 
-
 An deprecated command that I might remove
 
      ACCURACY                            (double)                 ---only for unstucking simulations. the higher the number, the higher accuracy--  OBSOLETO       --(*)
