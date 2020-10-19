@@ -1,3 +1,6 @@
+From dissolution theory, we know that dislocations play a key role in the dissolution rate and dissolution mechanism. In KIMERA, the dislocations are represented as...
+Dislocations can be set in the xy, xz, or yz planes:
+
 ADD_XY_DISLOCATION                  (double)x    (double)y   (double)radius     
                                                  (optional line) FROM_Z_TO_Z          (double)bot_z       (double)top_z
                                                  (optional line) ANGLE_XZ_ANGLE_YZ    (double)angle_xz    (double)angle_yz
