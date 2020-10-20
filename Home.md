@@ -6,6 +6,8 @@ The typical input file in KIMERA should include:
 
 1. Simulation box construction and site or atom positions
 2. Event definition
-3. Output options
+3. Physical parameters 
+4. Simulation parameters (seeds, parallelisation, etc)
+5. Output options
 
 However, there are other steps in 
