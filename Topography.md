@@ -1,4 +1,4 @@
-## Dislocations 
+### Dislocations 
 
 From dissolution theory, we know that dislocations play a key role in the dissolution rate and dissolution mechanism. In KIMERA, the dislocations are represented as...
 Dislocations can be set in the xy, xz, or yz planes.
@@ -18,7 +18,7 @@ Two optional lines control the length of the dislocation, where does it start an
     (optional line) FROM_X_TO_X          (double)bot_x       (double)top_x
     (optional line) ANGLE_YX_ANGLE_ZX    (double)angle_yx    (double)angle_zx
   
-Several shapes                                             
+The topography can be built using several shapes.                                             
     
     ADD_CUBE                            (double)x    (double)y    (double)z    (double)side       
     REMOVE_CUBE                         (double)x    (double)y    (double)z    (double)side
