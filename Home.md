@@ -4,8 +4,8 @@ KIMERA is a scientific tool for the study of mineral dissolution. It implements 
 
 The typical input file in KIMERA should include:
 
-1. Simulation box construction
+1. Simulation box construction and site or atom positions
 2. Event definition
 3. Output options
 
-1. 
+However, there are other steps in 
