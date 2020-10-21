@@ -1,3 +1,3 @@
 
 
-<img src="https://raw.githubusercontent.com/hegoimanzano/KIMERA/main/Imagen%20PNG.png" width="400" height="450" />
+<div align="center"> <img src="https://raw.githubusercontent.com/hegoimanzano/KIMERA/main/Imagen%20PNG.png" width="400" height="450" />
