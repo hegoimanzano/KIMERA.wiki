@@ -1,0 +1,1 @@
+![Input](https://raw.githubusercontent.com/hegoimanzano/KIMERA/main/Imagen%20PNG.png)
