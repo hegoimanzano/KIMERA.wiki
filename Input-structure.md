@@ -1,1 +1,1 @@
-![Input](https://raw.githubusercontent.com/hegoimanzano/KIMERA/main/Imagen%20PNG.png =10x20)
+![In](https://raw.githubusercontent.com/hegoimanzano/KIMERA/main/Imagen%20PNG.png =10x20)
