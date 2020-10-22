@@ -29,5 +29,6 @@ This command will be moved to CELL
 
      PERIODICITY                         (optional)A  (optional)B  (optional)C
 
+To be moved
 
      DISTANCE_ACCURACY                   (double)                 --- distance threshold to group neighbours in a sligh diferent distance. 
