@@ -1,3 +1,4 @@
 The commands for a KIMERA simulation can be classified in several categories: 
 
-<div align="center"> <img src="https://raw.githubusercontent.com/hegoimanzano/KIMERA/main/Imagen%20PNG.png" width="400" height="450" />
+1) Creation of the simulation box and the reactive sites on it
+2) Simulation box modifications. The actual topology of the dissolving system is built “sculpting” the simulation box. For instance, half of the sites in the z direction can be removed to create a flat surface, and then atoms can be added to create add atoms, islands, etc. Or 
