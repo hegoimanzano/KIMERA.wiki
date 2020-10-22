@@ -1,3 +1,7 @@
+Para sacar radio de giro.
+
+    SET_MASS                           (text)element       (double)mass           -- atomic mass units (a)            --(*)
+
 FSAfg
  
      DELTA_G*                            (double)          --(*)
