@@ -1,10 +1,4 @@
-The simulation box dimensions are defined by:
-
-    DIMENSION_A                        (int)				--(**)
-    DIMENSION_B                        (int)				--(**)
-    DIMENSION_C                        (int)				--(**)
-
-Then, inside the box, the uni cell is defined. The unit cell can 
+First,  the uni cell is defined. The unit cell can 
 
     CELL_A                             (double)				--(**)
     CELL_B                             (double)				--(**)
@@ -14,6 +8,13 @@ Then, inside the box, the uni cell is defined. The unit cell can
     CELL_BETA                          (double)				--(**)
     CELL_GAMMA                         (double)				--(**)
 
+Then simulation box replicating the cell
+
+    DIMENSION_A                        (int)				--(**)
+    DIMENSION_B                        (int)				--(**)
+    DIMENSION_C                        (int)				--(**)
+
+T
 Normally, dissolution simulations are done in slab models to mimic macroscopic surfaces, i.e. with periodic boundary conditions in x and y, making the reactive surface perpendicular to the z axis. In other cases we may want to simulate particles, and no Nevertheless, if part KIMERA is flexible,
 
 This command will be moved to CELL
