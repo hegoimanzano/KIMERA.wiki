@@ -8,16 +8,18 @@ Simulation time. The following three commands are incompatible
 
      TARGET_TIME                         (double)           --(*)
      ESTIMATE_TIME					    --(*)
-     TARGET_STEP					    --(*)
-
-An deprecated command that I might remove
-
-     ACCURACY                            (double)                 ---only for unstucking simulations. the higher the number, the higher accuracy--  OBSOLETO       --(*)
+     TARGET_STEP			 (double)	    --(*)
 
 Simulation in paralel and other "Control" parameters. This are not physical parameters. I will put them in 2 sections
 
-    PARALLELIZE_SIMULATION              (int)cores             --(*)          
+    PARALLELIZE_SIMULATION              (int)cores             --(*) 
+
+Linear search, otherwise automatically binay search
+         
     LINEAL_SEARCH                                              --(*)
+
+Seeds for the random processes. Seed simulation is the seed for KMC and seed box for random atomic sites in the simulation box
+
     SEED_BOX                            (int)                  
     SEED_SIMULATION                     (int)                   ---PARALLELIZE_SIMULATION & SEED_SIMULATION incompatible---     --(*)
 
