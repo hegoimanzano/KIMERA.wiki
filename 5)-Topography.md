@@ -38,6 +38,9 @@ The topography can be built using several shapes.
     REMOVE_GENERAL_ELLIPSOID            (double)A    (double)B    (double)C    (double)D    (double)E   (double)F   (double)G   (double)H   (double)J   (double)K     --Ax^2+By^2+Cz^2+Dxy+Exz+Fyz+Gx+Hy+Jz+K<1
     DEFINE_INSOLUBLE_GENERAL_ELLIPSOID  (double)A    (double)B    (double)C    (double)D    (double)E   (double)F   (double)G   (double)H   (double)J   (double)K     --Ax^2+By^2+Cz^2+Dxy+Exz+Fyz+Gx+Hy+Jz+K<1
 
+
+Define insoluble planes. This can be used to XXXX or xxxx: 
+
     DEFINE_INSOLUBLE_PLANE              (double)A    (double)B    (double)C    (double)D   (double)distance
     DEFINE_SOLUBLE_PLANE                (double)A    (double)B    (double)C    (double)D   (double)distance  DUPLICADO!!
     REMOVE_PLANE                        (double)A    (double)B    (double)C    (double)D   (double)distance
