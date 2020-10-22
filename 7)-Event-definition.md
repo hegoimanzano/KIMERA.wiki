@@ -1,7 +1,5 @@
 One (or more, but usually one) DEFINE_DISSOLUTION_EVENT command for each target_atom_type
 
-
-
 At least one of the following "Neighbour" commands is compulsary for running a simulation. It is possible to repeat commands as much as needed. Each "Neighbour" command adds its contribution to the total energy barrier.
 
     DEFINE_DISSOLUTION_EVENT     (text)target_atom_type                   
