@@ -4,7 +4,7 @@ For the moment, I have managed the installation of KIMERA in some Windows and Li
 
 REQUERIMENTS:
 
--a C++ compiler. I have used TDM-GCC [2] on Windows and GCC [3] on linux. You need 4.9.2 or higher (the current version for TDM-GCC is 9.2.0 and for GCC is 10.2) (on 21/12/2020)
+-a C++ compiler. I have used TDM-GCC [2] on Windows and GCC [3] on linux. You need 4.9.2 or higher (the current version on 21/12/2020 for TDM-GCC is 9.2.0 and for GCC is 10.2)
 
 -openmp library.
 
