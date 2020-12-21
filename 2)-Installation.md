@@ -4,11 +4,11 @@ For the moment, I have managed the installation of KIMERA in some Windows and Li
 
 REQUERIMENTS:
 -a C++ compiler [2]. I have used MinGw. You need 4.9.2 or higher (the current version is 9.2.0)
--openmp library,** which is available as an opcional component in the MinGw compiler installation**.
+-openmp library, **which is available as an opcional component in the MinGw compiler installation** .
 
 STEPS:
 1) Installation of MinGw
-   - Installation of openMP library. 
+   - Installation of openMP library. ![](D:\Imagenes\libgomp.png)
    
 
 
