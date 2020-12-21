@@ -59,7 +59,7 @@ For the moment, I have managed the installation of KIMERA in some Windows and Li
 
       `Kimera.exe C:\Programs\Kimera\examples\AB_Kossel_crystal_random\kimera.input`
 
-      same, but printing the log in a text file:
+      same, but print the log in a text file:
  
       `Kimera.exe C:\Programs\Kimera\examples\AB_Kossel_crystal_random\kimera.input > log.txt`
 
@@ -109,7 +109,7 @@ For the moment, I have managed the installation of KIMERA in some Windows and Li
 
      `./Kimera.exe /home/user/Kimera/examples/AB_Kossel_crystal_random/kimera.input`
 
-      same, but printing the log in a text file:
+      same, but print the log in a text file:
  
      `./Kimera.exe /home/user/Kimera/examples/AB_Kossel_crystal_random/kimera.input > log.txt`
 
