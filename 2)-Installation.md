@@ -43,7 +43,7 @@ For the moment, I have managed the installation of KIMERA in some Windows and Li
  3. (OPCIONAL, BUT RECCOMENDED) Install zip program. KIMERA will automatically zip your output files.
       [zip 3.0](https://sourceforge.net/projects/gnuwin32/files/zip/3.0/zip-3.0-setup.exe/download?use_mirror=kumisystems) 
        
-     For Windows to recognise the 'zip' command, you will need to 'edit the system environment variables'.                           
+     For Windows to recognise the 'zip' command, you will need to 'edit the system environment variables'. [4]                         
      1- [image](https://drive.google.com/file/d/1KzccSxn93tkGJ1euRS87dPSkn1t5po9x/view?usp=sharing)                          
      2- [image](https://drive.google.com/file/d/1zp34OxpAQSXOZZoSS07_aAsZmJJWvLes/view?usp=sharing)                          
      3- [image](https://drive.google.com/file/d/16q9xW-JoeCFiFjY8ibLLCRj53fqHvPAt/view?usp=sharing)                          
@@ -109,12 +109,13 @@ For the moment, I have managed the installation of KIMERA in some Windows and Li
      B. Nevertheless, you can also move your input files to the same folder as Kimera.exe, and execute it.
 
 
-
-
-
+***
+Sources.
 
 [1] https://www.openmp.org//wp-content/uploads/cspec20.pdf (available on 21/12/2020)
 
-[2] https://hank.feild.org/courses/common/cpp-compiler.html (available on 21/12/2020)
+[2] https://jmeubank.github.io/tdm-gcc/ (available on 21/12/2020)
 
-[3] https://jmeubank.github.io/tdm-gcc/
+[2] https://gcc.gnu.org/ (available on 21/12/2020)
+
+[4] https://hank.feild.org/courses/common/cpp-compiler.html (available on 21/12/2020)
