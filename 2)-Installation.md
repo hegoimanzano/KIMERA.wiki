@@ -72,7 +72,16 @@ For the moment, I have managed the installation of KIMERA in some Windows and Li
   LINUX: 
 
 1) Installation of [GCC](https://gcc.gnu.org/)
-     - Installation of openMP library, **which is available as an optional component in the GCC compiler installation**
+
+      `sudo apt update`
+
+      `sudo apt install build-essential`
+
+      `sudo apt-get install manpages-dev`
+
+     - Installation of openMP library
+
+      `sudo apt-get install libomp-dev`
 
 2) Compilation of KIMERA. In the terminal, go to KIMERA folder
 
@@ -86,7 +95,7 @@ For the moment, I have managed the installation of KIMERA in some Windows and Li
 
      make sure that the program have execution rights:
 
-     `chmod 777 Kimera.exe`
+     `sudo chmod 777 Kimera.exe`
 
 3) (OPTIONAL, BUT RECOMMENDED) Install zip program. KIMERA will automatically zip your output files.
 
