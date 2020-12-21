@@ -4,9 +4,9 @@ For the moment, I have managed the installation of KIMERA in some Windows and Li
 
 **REQUERIMENTS:**
 
--a C++ compiler. I have used TDM-GCC [2] on Windows and GCC [3] on linux. You need 4.9.2 or higher (the current version on 21/12/2020 for TDM-GCC is 9.2.0 and for GCC is 10.2)
+-a **C++ compiler**. I have used TDM-GCC [2] on Windows and GCC [3] on linux. You need 4.9.2 or higher (the current version on 21/12/2020 for TDM-GCC is 9.2.0 and for GCC is 10.2)
 
--openmp library.
+-**openmp library**.
 
 **STEPS:**
 
@@ -14,7 +14,7 @@ For the moment, I have managed the installation of KIMERA in some Windows and Li
   1) Installation of TDM-GCC
      - Installation of openMP library, **which is available as an opcional component in the TDM-GCC compiler installation**  
 
-[Image](https://drive.google.com/file/d/1jOLBKqnkIHV3JAjz_sFoeyZMmK8hJtUu/view?usp=sharing)
+       [Image](https://drive.google.com/file/d/1jOLBKqnkIHV3JAjz_sFoeyZMmK8hJtUu/view?usp=sharing)
 
 [comment]: <> (To check that your compiler has been successfully installed, access to the command prompt and write `g++` you can access the windows command prompt by writting `cmd` after preessig Windows key and 'r' key) 
 
@@ -25,29 +25,29 @@ For the moment, I have managed the installation of KIMERA in some Windows and Li
 
   2) Compilation of KIMERA. 
 
-   In the command prompt, go to your KIMERA folder by indicating the path to it. 
+     In the command prompt, go to your KIMERA folder by indicating the path to it. 
 
-`cd C:\Path\to\your\KIMERA\folder\`
+      `cd C:\Path\to\your\KIMERA\folder\`
 
-for example: `cd C:\Programs\Kimera\` 
+     for example: `cd C:\Programs\Kimera\` 
 
-compile it with the following command, change the paths if neccesary. (In this example we have installed the 64 version in the default installation folder):
+     compile it with the following command, change the paths if neccesary. (In this example we have installed the 64 version in the default installation folder):
 
-`C:\TDM-GCC-64\bin\g++.exe -L\C:\TDM-GCC-64\lib\gcc\x86_64-w64-mingw32\9.2.0\include\  -Wl,-rpath=C:\TDM-GCC-64\lib\gcc\x86_64-w64-mingw32\9.2.0\include\   -Wall -fexceptions -fopenmp -std=c++11 -O3 include\Atom.h include\Box.h include\Cell.h include\Control.h include\Data_printer.h include\Data_reader.h include\Event.h include\Event_definition.h include\Event_stack.h include\Event_stack_unstuck.h include\Linked_neighbour.h include\Models.h include\Position.h include\RandomGenerator.h include\Record.h include\Simulation.h include\Sym_equation.h include\Tracker.h include\Util.h  main.cpp src\Atom.cpp src\Box.cpp src\Cell.cpp src\Control.cpp src\Data_printer.cpp src\Data_reader.cpp src\Event.cpp src\Event_definition.cpp src\Event_stack.cpp src\Event_stack_unstuck.cpp src\Linked_neighbour.cpp src\Models.cpp src\Position.cpp src\RandomGenerator.cpp src\Record.cpp src\Simulation.cpp src\Sym_equation.cpp src\Tracker.cpp src\Util.cpp -Iinclude -o Kimera.exe` 
+      `C:\TDM-GCC-64\bin\g++.exe -L\C:\TDM-GCC-64\lib\gcc\x86_64-w64-mingw32\9.2.0\include\  -Wl,-rpath=C:\TDM-GCC-64\lib\gcc\x86_64-w64-mingw32\9.2.0\include\   -Wall -fexceptions -fopenmp -std=c++11 -O3 include\Atom.h include\Box.h include\Cell.h include\Control.h include\Data_printer.h include\Data_reader.h include\Event.h include\Event_definition.h include\Event_stack.h include\Event_stack_unstuck.h include\Linked_neighbour.h include\Models.h include\Position.h include\RandomGenerator.h include\Record.h include\Simulation.h include\Sym_equation.h include\Tracker.h include\Util.h  main.cpp src\Atom.cpp src\Box.cpp src\Cell.cpp src\Control.cpp src\Data_printer.cpp src\Data_reader.cpp src\Event.cpp src\Event_definition.cpp src\Event_stack.cpp src\Event_stack_unstuck.cpp src\Linked_neighbour.cpp src\Models.cpp src\Position.cpp src\RandomGenerator.cpp src\Record.cpp src\Simulation.cpp src\Sym_equation.cpp src\Tracker.cpp src\Util.cpp -Iinclude -o Kimera.exe` 
 
 
 
 3) (OPCIONAL, BUT RECCOMENDED) Install zip program. KIMERA will automatically zip your output files.
 
-[zip 3.0](https://sourceforge.net/projects/gnuwin32/files/zip/3.0/zip-3.0-setup.exe/download?use_mirror=kumisystems)
+       [zip 3.0]( https://sourceforge.net/projects/gnuwin32/files/zip/3.0/zip-3.0-setup.exe/download?use_mirror=kumisystems )
 
-In order for Windows to recognise the 'zip' command, you will need to 'edit the system environment variables' 
+       In order for Windows to recognise the 'zip' command, you will need to 'edit the system environment variables' 
 
-    1. [image](https://drive.google.com/file/d/1KzccSxn93tkGJ1euRS87dPSkn1t5po9x/view?usp=sharing)
-    2. [image](https://drive.google.com/file/d/1zp34OxpAQSXOZZoSS07_aAsZmJJWvLes/view?usp=sharing)
-    3. [image](https://drive.google.com/file/d/16q9xW-JoeCFiFjY8ibLLCRj53fqHvPAt/view?usp=sharing)
-    4. add new line with the path where zip have been installed, for example `C:\Program Files (x86)\GnuWin32\bin`
-    5. Ok to all
+         1.  [image](https://drive.google.com/file/d/1KzccSxn93tkGJ1euRS87dPSkn1t5po9x/view?usp=sharing)
+         2.  [image](https://drive.google.com/file/d/1zp34OxpAQSXOZZoSS07_aAsZmJJWvLes/view?usp=sharing)
+         3.  [image](https://drive.google.com/file/d/16q9xW-JoeCFiFjY8ibLLCRj53fqHvPAt/view?usp=sharing)
+         4.  add new line with the path where zip have been installed, for example `C:\Program Files (x86)\GnuWin32\bin`
+         5.  Ok to all
 
 
 
