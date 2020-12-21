@@ -2,13 +2,13 @@ KIMERA is written in the standard c++11, which ensures its portability. Therefor
 
 For the moment, I have managed the installation of KIMERA in some Windows and Linux machines:
 
-REQUERIMENTS:
+**REQUERIMENTS:**
 
 -a C++ compiler. I have used TDM-GCC [2] on Windows and GCC [3] on linux. You need 4.9.2 or higher (the current version on 21/12/2020 for TDM-GCC is 9.2.0 and for GCC is 10.2)
 
 -openmp library.
 
-STEPS:
+**STEPS:**
 
   WINDOWS: 
   1) Installation of TDM-GCC
@@ -46,14 +46,14 @@ In order for Windows to recognise the 'zip' command, you will need to 'edit the 
     1. [image](https://drive.google.com/file/d/1KzccSxn93tkGJ1euRS87dPSkn1t5po9x/view?usp=sharing)
     2. [image](https://drive.google.com/file/d/1zp34OxpAQSXOZZoSS07_aAsZmJJWvLes/view?usp=sharing)
     3. [image](https://drive.google.com/file/d/16q9xW-JoeCFiFjY8ibLLCRj53fqHvPAt/view?usp=sharing)
-    4. add new line with the path where zip have been installed, for exaple `C:\Program Files (x86)\GnuWin32\bin`
+    4. add new line with the path where zip have been installed, for example `C:\Program Files (x86)\GnuWin32\bin`
     5. Ok to all
 
 
 
 4) USAGE TIPS
 
-A. To use Kimera it is better to use it from the command prompt by expecfic the path to the input file
+A. It is better to use Kimera from the command prompt by expecfic the path to the input file
 
 `Kimera.exe  path\to\kimera\inputfile\kimera.input`
 
@@ -66,6 +66,40 @@ same, but printing the log in a text file:
 B. Nevertheless, you can also move your input files to the same folder as Kimera.exe, and double-clicked it.
 
  
+  LINUX: 
+
+1) Installation of GCC
+     - Installation of openMP library, **which is available as an opcional component in the GCC compiler installation**
+
+2) Compilation of KIMERA. In the terminal, go to Kimera folder
+
+for example `cd  /home/user/Kimera`
+
+execute the makefile with `make`
+
+If it doesn't work, try by expecificing the path to your compliler (see and edit the makefile)
+
+make sure that the program have execution rights:
+
+`chmod 777 Kimera.exe´
+
+3) (OPCIONAL, BUT RECCOMENDED) Install zip program. KIMERA will automatically zip your output files.
+
+`sudo apt-get install zip`
+
+4) USAGE TIPS
+
+A. It is better to use Kimera from the terminal by expecfic the path to the input file
+
+`Kimera.exe  path/to/kimera/inputfile/kimera.input`
+
+for example `./Kimera.exe /home/user/Kimera/examples/AB_Kossel_crystal_random/kimera.input`
+
+same, but printing the log in a text file:
+ 
+`./Kimera.exe /home/user/Kimera/examples/AB_Kossel_crystal_random/kimera.input > log.txt`
+
+B. Nevertheless, you can also move your input files to the same folder as Kimera.exe, and execute it.
 
 
 
