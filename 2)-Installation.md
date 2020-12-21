@@ -3,15 +3,18 @@ KIMERA is written in the standard c++11, which ensures its portability. Therefor
 For the moment, I have managed the installation of KIMERA in some Windows and Linux machines:
 
 REQUERIMENTS:
+
 -a C++ compiler. I have used TDM-GCC [2] on Windows and GCC [3] on linux. You need 4.9.2 or higher (the current version for TDM-GCC is 9.2.0 and for GCC is 10.2) (on 21/12/2020)
--openmp library, **which is available as an opcional component in the TDM-GCC compiler installation** .
+
+-openmp library.
 
 STEPS:
+
   WINDOWS: 
   1) Installation of TDM-GCC
-     - Installation of openMP library. 
+     - Installation of openMP library, **which is available as an opcional component in the TDM-GCC compiler installation**  ![Image](https://drive.google.com/file/d/1jOLBKqnkIHV3JAjz_sFoeyZMmK8hJtUu/view?usp=sharing)
 
-![](https://drive.google.com/file/d/1jOLBKqnkIHV3JAjz_sFoeyZMmK8hJtUu/view?usp=sharing)
+
 
 
 (OPCIONAL, BUT RECCOMENDED)
