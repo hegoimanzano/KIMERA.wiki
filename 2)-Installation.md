@@ -1,4 +1,4 @@
-KIMERA is written in the standard c++11. Therefore, in order to install it, we will need the proper c++ compiler. Moreover, KIMERA is paralelizated by means of the OPENMP library [1] so such library is also requiered. 
+KIMERA is written in the standard C++11. Therefore, in order to install it, we will need the proper c++ compiler. Moreover, KIMERA is paralelizated by means of the OPENMP library [1] so such library is also requiered. 
 
 For the moment, I have managed the installation of KIMERA in some Windows and Linux machines:
 
