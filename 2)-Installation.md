@@ -14,6 +14,7 @@ STEPS:
   1) Installation of TDM-GCC
      - Installation of openMP library, **which is available as an opcional component in the TDM-GCC compiler installation**  
 
+![Imagen](https://drive.google.com/file/d/1jOLBKqnkIHV3JAjz_sFoeyZMmK8hJtUu/view?usp=sharing)
 [Image](https://drive.google.com/file/d/1jOLBKqnkIHV3JAjz_sFoeyZMmK8hJtUu/view?usp=sharing)
 
 [comment]: <> (To check that your compiler has been successfully installed, access to the command prompt and write `g++` you can access the windows command prompt by writting `cmd` after preessig Windows key and 'r' key) 
