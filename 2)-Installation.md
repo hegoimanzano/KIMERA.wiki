@@ -40,7 +40,7 @@ For the moment, I have managed the installation of KIMERA in some Windows and Li
 
       `C:\TDM-GCC-64\bin\g++.exe -L\C:\TDM-GCC-64\lib\gcc\x86_64-w64-mingw32\9.2.0\include\  -Wl,-rpath=C:\TDM-GCC-64\lib\gcc\x86_64-w64-mingw32\9.2.0\include\   -Wall -fexceptions -fopenmp -std=c++11 -O3 include\Atom.h include\Box.h include\Cell.h include\Control.h include\Data_printer.h include\Data_reader.h include\Event.h include\Event_definition.h include\Event_stack.h include\Event_stack_unstuck.h include\Linked_neighbour.h include\Models.h include\Position.h include\RandomGenerator.h include\Record.h include\Simulation.h include\Sym_equation.h include\Tracker.h include\Util.h  main.cpp src\Atom.cpp src\Box.cpp src\Cell.cpp src\Control.cpp src\Data_printer.cpp src\Data_reader.cpp src\Event.cpp src\Event_definition.cpp src\Event_stack.cpp src\Event_stack_unstuck.cpp src\Linked_neighbour.cpp src\Models.cpp src\Position.cpp src\RandomGenerator.cpp src\Record.cpp src\Simulation.cpp src\Sym_equation.cpp src\Tracker.cpp src\Util.cpp -Iinclude -o Kimera.exe` 
 
- 3. (OPCIONAL, BUT RECCOMENDED) Install zip program. KIMERA will automatically zip your output files.
+ 3. (OPCIONAL, BUT RECOMMENDED) Install zip program. KIMERA will automatically zip your output files.
       [zip 3.0](https://sourceforge.net/projects/gnuwin32/files/zip/3.0/zip-3.0-setup.exe/download?use_mirror=kumisystems) 
        
      For Windows to recognise the 'zip' command, you will need to 'edit the system environment variables'. [4]                         
@@ -88,7 +88,7 @@ For the moment, I have managed the installation of KIMERA in some Windows and Li
 
      `chmod 777 Kimera.exe´
 
-3) (OPCIONAL, BUT RECCOMENDED) Install zip program. KIMERA will automatically zip your output files.
+3) (OPCIONAL, BUT RECOMMENDED) Install zip program. KIMERA will automatically zip your output files.
 
      `sudo apt-get install zip`
 
