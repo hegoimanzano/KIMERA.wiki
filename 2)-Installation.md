@@ -1,4 +1,4 @@
-KIMERA is written in the standard c++11, which ensures its portability. Therefore, in order to install it, we will only need the proper c++ compiler. Apart from this, KIMERA is paralelizated by means of the OPENMP library [1] so such library is also requiered to be in our system. 
+KIMERA is written in the standard c++11, which ensures its portability. Therefore, in order to install it, we will only need the proper c++ compiler. Apart from this, KIMERA is paralelizated by means of the OPENMP library [1] so such library is also requiered. 
 
 For the moment, I have managed the installation of KIMERA in some Windows and Linux machines:
 
@@ -14,14 +14,24 @@ STEPS:
   1) Installation of TDM-GCC
      - Installation of openMP library, **which is available as an opcional component in the TDM-GCC compiler installation**  ![Image](https://drive.google.com/file/d/1jOLBKqnkIHV3JAjz_sFoeyZMmK8hJtUu/view?usp=sharing)
 
-      To check that your compiler has been successfully installed, access to the command line and write `g++` (you can access the windows command line by writting `cmd` after preessig Windows key and 'r' key). 
+      To check that your compiler has been successfully installed, access to the command prompt and write `g++` (you can access the windows command prompt by writting `cmd` after preessig Windows key and 'r' key). 
 
-    A. If you get a fatal error because you don't have input file, it is nice. It means that your computer recognise the g++ command and so your compiler is installed.
+    A. If you get a fatal error because you don't have the neccesary inputs, it is nice. It means that your computer recognise the g++ command and so your compiler is correctly installed.
 
     B. If g++ is not recognised, try by restarting your system. If you get the same error, you will need to 'edit the system environment variables'.
 
 
   2) Compilation of KIMERA. 
+
+   In the command prompt, go to your KIMERA folder by indicating the path to it. 
+
+`cd C:\Path\to\your\KIMERA\folder\`
+
+`cd C:\Programs\Kimera\` (for example)
+
+compile it with the following comand:
+
+`C:\TDM-GCC-64\bin\g++.exe -L\C:\TDM-GCC-64\lib\gcc\x86_64-w64-mingw32\9.2.0\include\  -Wl,-rpath=C:\TDM-GCC-64\lib\gcc\x86_64-w64-mingw32\9.2.0\include\   -Wall -fexceptions -fopenmp -std=c++11 -O3 include\Atom.h include\Box.h include\Cell.h include\Control.h include\Data_printer.h include\Data_reader.h include\Event.h include\Event_definition.h include\Event_stack.h include\Event_stack_unstuck.h include\Linked_neighbour.h include\Models.h include\Position.h include\RandomGenerator.h include\Record.h include\Simulation.h include\Sym_equation.h include\Tracker.h include\Util.h  main.cpp src\Atom.cpp src\Box.cpp src\Cell.cpp src\Control.cpp src\Data_printer.cpp src\Data_reader.cpp src\Event.cpp src\Event_definition.cpp src\Event_stack.cpp src\Event_stack_unstuck.cpp src\Linked_neighbour.cpp src\Models.cpp src\Position.cpp src\RandomGenerator.cpp src\Record.cpp src\Simulation.cpp src\Sym_equation.cpp src\Tracker.cpp src\Util.cpp -Iinclude -o Kimera.exe` 
 
 
 
