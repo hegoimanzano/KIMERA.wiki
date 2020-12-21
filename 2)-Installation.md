@@ -47,7 +47,7 @@ For the moment, I have managed the installation of KIMERA in some Windows and Li
      1- [image](https://drive.google.com/file/d/1KzccSxn93tkGJ1euRS87dPSkn1t5po9x/view?usp=sharing)                          
      2- [image](https://drive.google.com/file/d/1zp34OxpAQSXOZZoSS07_aAsZmJJWvLes/view?usp=sharing)                          
      3- [image](https://drive.google.com/file/d/16q9xW-JoeCFiFjY8ibLLCRj53fqHvPAt/view?usp=sharing)                          
-     4- add new line with the path where zip have been installed, for example `C:\Program Files (x86)\GnuWin32\bin`                          
+     4- add new line with the path where zip have been installed, for example by default `C:\Program Files (x86)\GnuWin32\bin`                          
      5- Ok to all                          
 
 
