@@ -14,7 +14,6 @@ STEPS:
   1) Installation of TDM-GCC
      - Installation of openMP library, **which is available as an opcional component in the TDM-GCC compiler installation**  
 
-![Imagen](https://drive.google.com/file/d/1jOLBKqnkIHV3JAjz_sFoeyZMmK8hJtUu/view?usp=sharing)
 [Image](https://drive.google.com/file/d/1jOLBKqnkIHV3JAjz_sFoeyZMmK8hJtUu/view?usp=sharing)
 
 [comment]: <> (To check that your compiler has been successfully installed, access to the command prompt and write `g++` you can access the windows command prompt by writting `cmd` after preessig Windows key and 'r' key) 
@@ -38,12 +37,19 @@ compile it with the following command, change the paths if neccesary. (In this e
 
 
 
-
-
-
-
-
 3) (OPCIONAL, BUT RECCOMENDED) Install zip program. KIMERA will automatically zip your output files.
+
+[zip 3.0](https://sourceforge.net/projects/gnuwin32/files/zip/3.0/zip-3.0-setup.exe/download?use_mirror=kumisystems)
+
+In order for Windows to recognise the 'zip' command, you will need to 'edit the system environment variables' 
+
+    1. [image](https://drive.google.com/file/d/1KzccSxn93tkGJ1euRS87dPSkn1t5po9x/view?usp=sharing)
+    2. [image](https://drive.google.com/file/d/1zp34OxpAQSXOZZoSS07_aAsZmJJWvLes/view?usp=sharing)
+    3. [image](https://drive.google.com/file/d/16q9xW-JoeCFiFjY8ibLLCRj53fqHvPAt/view?usp=sharing)
+    4. add new line with the path where zip have been installed, for exaple `C:\Program Files (x86)\GnuWin32\bin`
+    5. Ok to all
+
+
 
 4) USAGE TIPS
 
