@@ -53,7 +53,7 @@ For the moment, I have managed the installation of KIMERA in some Windows and Li
 
 4. USAGE TIPS
 
-     A. It is better to use KIMERA from the command prompt by expecfic the path to the input file
+     A. It is better to use KIMERA from the command prompt by specifying the path to the input file
 
       `Kimera.exe  path\to\kimera\inputfile\kimera.input`
 
@@ -91,7 +91,7 @@ For the moment, I have managed the installation of KIMERA in some Windows and Li
 
      execute the makefile with `make`
 
-     If it doesn't work, try by expecificing the path to your compliler (see and edit the makefile in the KIMERA folder)
+     If it doesn't work, try to specify the path to your compliler (see and edit the makefile in the KIMERA folder)
 
      make sure that the program have execution rights:
 
@@ -103,7 +103,7 @@ For the moment, I have managed the installation of KIMERA in some Windows and Li
 
 4) USAGE TIPS
 
-     A. It is better to use KIMERA from the terminal by expecfic the path to the input file
+     A. It is better to use KIMERA from the terminal by specifying the path to the input file
 
      `./Kimera.exe  path/to/kimera/inputfile/kimera.input`
 
