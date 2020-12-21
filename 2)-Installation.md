@@ -8,8 +8,6 @@ For the moment, I have managed the installation of KIMERA in some Windows and Li
 
 -**openmp library**.
 
-**STEPS:**
-
 ***
   WINDOWS: 
 
