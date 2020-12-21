@@ -86,7 +86,7 @@ For the moment, I have managed the installation of KIMERA in some Windows and Li
 
      make sure that the program have execution rights:
 
-     `chmod 777 Kimera.exe´
+     `chmod 777 Kimera.exe`
 
 3) (OPTIONAL, BUT RECOMMENDED) Install zip program. KIMERA will automatically zip your output files.
 
