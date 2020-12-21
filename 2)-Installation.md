@@ -10,7 +10,8 @@ STEPS:
   WINDOWS: 
   1) Installation of TDM-GCC
      - Installation of openMP library. 
-   ![](https://drive.google.com/file/d/1jOLBKqnkIHV3JAjz_sFoeyZMmK8hJtUu/view?usp=sharing)
+
+![](https://drive.google.com/file/d/1jOLBKqnkIHV3JAjz_sFoeyZMmK8hJtUu/view?usp=sharing)
 
 
 (OPCIONAL, BUT RECCOMENDED)
