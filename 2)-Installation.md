@@ -14,6 +14,15 @@ STEPS:
   1) Installation of TDM-GCC
      - Installation of openMP library, **which is available as an opcional component in the TDM-GCC compiler installation**  ![Image](https://drive.google.com/file/d/1jOLBKqnkIHV3JAjz_sFoeyZMmK8hJtUu/view?usp=sharing)
 
+      To check that your compiler has been successfully installed, access to the command line and write `g++` (you can access the windows command line by writting `cmd` after preessig Windows key and 'r' key). 
+
+    A. If you get a fatal error because you don't have input file, it is nice. It means that your computer recognise the g++ command and so your compiler is installed.
+
+    B. If g++ is not recognised, try by restarting your system. If you get the same error, you will need to 'edit the system environment variables'.
+
+
+  2) Compilation of KIMERA. 
+
 
 
 
