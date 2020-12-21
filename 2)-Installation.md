@@ -14,7 +14,7 @@ For the moment, I have managed the installation of KIMERA in some Windows and Li
   WINDOWS: 
 
 
-  1. Installation of TDM-GCC [TDM-GCC](https://jmeubank.github.io/tdm-gcc/)
+  1. Installation of [TDM-GCC](https://jmeubank.github.io/tdm-gcc/)
      - Installation of openMP library, **which is available as an optional component in the TDM-GCC compiler installation**  
 
        [Image](https://drive.google.com/file/d/1jOLBKqnkIHV3JAjz_sFoeyZMmK8hJtUu/view?usp=sharing)
@@ -71,7 +71,7 @@ For the moment, I have managed the installation of KIMERA in some Windows and Li
 ***
   LINUX: 
 
-1) Installation of GCC  [GCC](https://gcc.gnu.org/)
+1) Installation of [GCC](https://gcc.gnu.org/)
      - Installation of openMP library, **which is available as an optional component in the GCC compiler installation**
 
 2) Compilation of KIMERA. In the terminal, go to KIMERA folder
