@@ -26,7 +26,7 @@ For the moment, I have managed the installation of KIMERA in some Windows and Li
 
   2. Compilation of KIMERA. 
 
-     In the command prompt, go to your KIMERA folder by indicating the path to it. 
+     In the command prompt (you can access the windows command prompt by writting `cmd` after preessig Windows key and 'r' key), go to your KIMERA folder by indicating the path to it. 
 
       `cd C:\Path\to\your\KIMERA\folder\`
 
