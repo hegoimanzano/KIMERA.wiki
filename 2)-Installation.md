@@ -91,7 +91,7 @@ For the moment, I have managed the installation of KIMERA in some Windows and Li
 
      If it doesn't work, try to specify the path to your compliler (see and edit the makefile in the KIMERA folder)
 
-     make sure that the program have execution rights:
+     make sure that the program has execution rights:
 
      `sudo chmod 777 Kimera.exe`
 
