@@ -1,13 +1,15 @@
 The commands for a KIMERA simulation can be classified in several categories: 
 
-**1)** Creation of the **simulation box** and the reactive sites on it. The commands are listed in section 4) [Simulation box](https://github.com/hegoimanzano/KIMERA/wiki/4)
+**1)** Creation of the **simulation box** and the reactive sites on it. The commands are listed in section 4) [Simulation box](https://github.com/hegoimanzano/KIMERA/wiki/4).
 
 **2)** **Simulation box modifications**. The actual topography and shape of the dissolving system can be specified by commands acting as system modifiers. The initial system box in 1) can be sculpted and changed to procude the desired one. The user can use an external script to help them to create their system.
-For example, In order to introduce in your system hundrends of adatoms (lonely atoms on the surface) at random postions, an external script to print the commands that  will be later used in the KIMERA input file is very handy. The topography and shape commands are listed in section 5) [Topography](https://github.com/hegoimanzano/KIMERA/wiki/5)
+For example, In order to introduce in your system hundrends of adatoms (lonely atoms on the surface) at random postions, an external script to print the commands that  will be later used in the KIMERA input file is very handy. The topography and shape commands are listed in section 5) [Topography](https://github.com/hegoimanzano/KIMERA/wiki/5).
 
-Moreover, the constituent atoms or particles of your system can be also modified after the system creation. Commands intended fo this porpuse are listed in section 6) [Particle type modifiers](https://github.com/hegoimanzano/KIMERA/wiki/6)
+Moreover, the constituent atoms or particles of your system can be also modified after the system creation. Commands intended fo this porpuse are listed in section 6) [Particle type modifiers](https://github.com/hegoimanzano/KIMERA/wiki/6).
 
-**3)** **Event definition**. In the KMC algorithm, in order to study the time evolution of the dissolving system, it is necessary to know beforehand the possible transitions, or events, that may happen in it. KIMERA recognises several commands to do the event definition as detailed as possible. The event defintion commands are listed in section 7) [Event definition](https://github.com/hegoimanzano/KIMERA/wiki/7)  
+**3)** **Event definition**. In the KMC algorithm, in order to study the time evolution of the dissolving system, it is necessary to know beforehand the possible transitions, or events, that may happen in it. KIMERA recognises several commands to do the event definition as detailed as possible. The event definition commands are listed in section 7) [Event definition](https://github.com/hegoimanzano/KIMERA/wiki/7).
+
+**4)** **Simulation Parameters**. Comm
 
 3) Atom modifiers
 4) Dissolution parameters 
