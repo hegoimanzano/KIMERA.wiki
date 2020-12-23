@@ -7,6 +7,8 @@ For example, In order to introduce in your system hundrends of adatoms (lonely a
 
 Moreover, the constituent atoms or particles of your system can be also modified after the system creation. Commands intended fo this porpuse are listed in section 6) [Particle type modifiers](https://github.com/hegoimanzano/KIMERA/wiki/6)
 
+**3)** **Event definition**. The system 
+
 3) Atom modifiers
 4) Dissolution parameters 
 5) Event definitions 
