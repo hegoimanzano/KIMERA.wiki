@@ -9,10 +9,6 @@ Moreover, the constituent atoms or particles of your system can be also modified
 
 **3)** **Event definition**. In the KMC algorithm, in order to study the time evolution of the dissolving system, it is necessary to know beforehand the possible transitions, or events, that may happen in it. KIMERA recognises several commands to do the event definition as detailed as possible. The event definition commands are listed in section 7) [Event definition](https://github.com/hegoimanzano/KIMERA/wiki/7).
 
-**4)** **Simulation Parameters**. Comm
+**4)** **Output requests**. The output of KIMERA consists of several files inteded for visualization and data analysis. The commands that handle the output files are listed in section 8) [Output requests](https://github.com/hegoimanzano/KIMERA/wiki/8).
 
-3) Atom modifiers
-4) Dissolution parameters 
-5) Event definitions 
-6) Simulation parameters 
-7) Output requests
+**5)** **Other parameters**. The finishing condition, the random generator seed, 
