@@ -7,7 +7,7 @@ For example, In order to introduce in your system hundrends of adatoms (lonely a
 
 Moreover, the constituent atoms or particles of your system can be also modified after the system creation. Commands intended fo this porpuse are listed in section 6) [Particle type modifiers](https://github.com/hegoimanzano/KIMERA/wiki/6)
 
-**3)** **Event definition**. The system 
+**3)** **Event definition**. In the KMC algorithm, in order to study the time evolution of the dissolving system, it is necessary to know beforehand the possible transitions, or events, that may happen in the system.
 
 3) Atom modifiers
 4) Dissolution parameters 
