@@ -1,9 +1,11 @@
 The commands for a KIMERA simulation can be classified in several categories: 
 
-**1)** Creation of the simulation box and the reactive sites on it. The commands are listed in section 4) [Simulation box](https://github.com/hegoimanzano/KIMERA/wiki/4)
+**1)** Creation of the **simulation box** and the reactive sites on it. The commands are listed in section 4) [Simulation box](https://github.com/hegoimanzano/KIMERA/wiki/4)
 
-**2)** Simulation box modifications. The actual topography and shape of the dissolving system can be specified by commands acting as system modifiers. The initial system box in 1) is sculpted and changed to procude the desired one. The user can use an external script to help them to create their system.
-For example, In order to introduce in your system hundrends of adatoms (lonely atoms on the surface) at random postions, an external script to print the commands that  will be later used in the KIMERA input file is very handy.
+**2)** **Simulation box modifications**. The actual topography and shape of the dissolving system can be specified by commands acting as system modifiers. The initial system box in 1) is sculpted and changed to procude the desired one. The user can use an external script to help them to create their system.
+For example, In order to introduce in your system hundrends of adatoms (lonely atoms on the surface) at random postions, an external script to print the commands that  will be later used in the KIMERA input file is very handy. The topography and shape commands are listed in section 5) [Topography](https://github.com/hegoimanzano/KIMERA/wiki/5)
+
+Moreover, 
 
  that modify the dissolving system.  sculping the 
 
