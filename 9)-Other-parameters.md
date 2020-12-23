@@ -27,3 +27,5 @@ Seeds for the random processes. Seed simulation is the seed for KMC and seed box
     SEED_BOX                            (int)                  
     SEED_SIMULATION                     (int)                   ---PARALLELIZE_SIMULATION & SEED_SIMULATION incompatible---     --(*)
 
+
+DISNTANCE ACCURACY
