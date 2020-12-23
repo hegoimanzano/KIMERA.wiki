@@ -1,3 +1,5 @@
+In the KMC algorithm, in order to study the time evolution of the dissolving system, it is necessary to know beforehand the possible transitions, or events, that may happen in it. These events have a rate to happen that follows an Arrhenius equation. 
+
 One (or more, but usually one) DEFINE_DISSOLUTION_EVENT command for each target_atom_type
 
 At least one of the following "Neighbour" commands is compulsary for running a simulation. It is possible to repeat commands as much as needed. Each "Neighbour" command adds its contribution to the total energy barrier.
