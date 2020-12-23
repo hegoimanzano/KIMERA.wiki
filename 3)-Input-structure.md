@@ -11,4 +11,4 @@ Moreover, the constituent atoms or particles of your system can be also modified
 
 **4)** **Output requests**. The output of KIMERA consists of several files inteded for visualization and data analysis. The commands that handle the output files are listed in section 8) [Output requests](https://github.com/hegoimanzano/KIMERA/wiki/8).
 
-**5)** **Other parameters**. The finishing condition, the random generator seed, the desired number of cores to run the simulation, or the are some the the commands listed in 9) [Other parameters](https://github.com/hegoimanzano/KIMERA/wiki/8).
+**5)** **Other parameters**. The finishing condition, the random generator seed, the desired number of cores to run the simulation, the distance threshold, or the search algorithm (lineal or binary) are some of the parameters that can be set. The commands that modify it are listed in 9) [Other parameters](https://github.com/hegoimanzano/KIMERA/wiki/9).
