@@ -1,3 +1,11 @@
+The first step to create your system is to define the parameters of the unit cell. The unit cell can correspond to a real mineral, like quartz, or to a theorical one, like a [Kossel crystal](https://en.wikipedia.org/wiki/Terrace_ledge_kink_model). Two points can be noted. 
+
+1. You can define as unit cell, a supercell consisting of several unit cells, or even the hole system. As we will see in section [Events definition](https://github.com/hegoimanzano/KIMERA/wiki/A.-Simulation-box), this will give more versatility to your simulation, but the program performance is greatly reduced.  
+
+2. The particles of your unit cell can represent actual atoms, or coarse grains. 
+
+3. you can define 'phantom postions' inside your unit cell without physical meaining but helping define the [events] of the system. 
+
 First,  the uni cell is defined. The unit cell can 
 
     CELL_A                             (double)				--(**)
