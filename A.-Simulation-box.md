@@ -16,11 +16,20 @@ The commands for defining the unit cell are the following:
     CELL_BETA                          (double)				--(**)
     CELL_GAMMA                         (double)				--(**)
 
-The positions of the different sites within the cell can be specified directly in the input file, useful in simple cases like the Kossel crystal:
+There are two ways of defining the positions of atoms or particles inside the unit cell.
 
-    POSITION         (text)element       (double)x   (double)y   (double)z    (double)occupancy --(***)
+They can be specified directly in the input file, useful in simple cases like the Kossel crystal:
 
-The positions can also be read from external files with a simple xyz format (useful to load experimental crystal structures), or with the KIMERA format (to restart jobs or perform multiple simulations with different conditions on the same structure):    
+    POSITION         (text)element       (double)x   (double)y   (double)z    (double)occupancy     --(***)
+
+or they can also be read from external files with a simple xyz format, useful to load experimental crystal structures of mineralogist databases ([AMS](http://rruff.geo.arizona.edu/AMS/amcsd.php), for example):
+
+    READ_POSITIONS_FROM_XYZ_FILE       (text)path_xyz_file	   				    --(***)
+
+where 'path_xyz_file' indicates the folder path of the xyz file in your computer. 
+
+
+ or with the KIMERA format (to restart jobs or perform multiple simulations with different conditions on the same structure):    
 
     READ_POSITIONS_FROM_XYZ_FILE       (text)path_xyz_file
     READ_SYSTEM_FROM_KIMERA_FILE       (text)path_kimera_file
