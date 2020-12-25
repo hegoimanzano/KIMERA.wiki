@@ -2,11 +2,11 @@ The first step to create your system is to define the parameters of the unit cel
 
 1. You can define as unit cell, a supercell consisting of several unit cells, or even the hole system. As we will see in section [Events definition](https://github.com/hegoimanzano/KIMERA/wiki/D.-Events-definition), this will give more versatility to your simulation, but the program performance is greatly reduced.  
 
-2. The particles of your unit cell can represent actual atoms, or [coarse grains] (https://en.wikipedia.org/wiki/Coarse-grained_modeling). 
+2. The particles of your unit cell can represent actual atoms, or [coarse grains](https://en.wikipedia.org/wiki/Coarse-grained_modeling). 
 
-3. you can define 'phantom postions' inside your unit cell without physical meaining but helping define the [events](https://github.com/hegoimanzano/KIMERA/wiki/D.-Events-definition) of your system. 
+3. you can define 'phantom positions' inside your unit cell without physical meaining but helping define the [events](https://github.com/hegoimanzano/KIMERA/wiki/D.-Events-definition) of your system. 
 
-First,  the uni cell is defined. The unit cell can 
+The commands for defining the unit cell are the following:
 
     CELL_A                             (double)				--(**)
     CELL_B                             (double)				--(**)
