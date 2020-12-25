@@ -53,7 +53,7 @@ Once our simulation box is defined, we can modify its shape as described in the 
 
 ***
 
-Apart from the described way to define your simulation system above, KIMERA can read your system directly from a input file in [KIMERA format](). The format of KIMERA can be found in this wiki, or in the 'instructions/' folder of this repository
+Apart from the described way to define your simulation system above, KIMERA can read your system directly from a input file in [KIMERA format](https://github.com/hegoimanzano/KIMERA/wiki/KIMERA-format). The format of KIMERA can be found in this wiki, or in the 'instructions/KIMERA_format.txt' in this repository.
 
 
 
