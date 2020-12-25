@@ -18,13 +18,13 @@ The commands for defining the unit cell are the following:
 
 There are two ways of defining the positions of atoms or particles inside the unit cell.
 
-1. They can be specified directly in the input file, useful in simple cases like the Kossel crystal:
+They can be specified directly in the input file, useful in simple cases like the Kossel crystal:
 
     POSITION         (text)element       (double)x   (double)y   (double)z    (double)occupancy     --(***)
 
 where the 'occupancy' (number bettwen 0 and 1) represents the likelihood to find that element in that position. 
 
-2. or they can also be read from external files with a simple xyz format, useful to load experimental crystal structures of mineralogist databases ([AMS](http://rruff.geo.arizona.edu/AMS/amcsd.php), for example):
+or they can also be read from external files with a simple xyz format, useful to load experimental crystal structures of mineralogist databases ([AMS](http://rruff.geo.arizona.edu/AMS/amcsd.php), for example):
 
     READ_POSITIONS_FROM_XYZ_FILE       (text)path_xyz_file	   				    --(***)
 
