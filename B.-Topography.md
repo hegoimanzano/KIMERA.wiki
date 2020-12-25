@@ -1,6 +1,76 @@
-All the possible features you can find in a mineral surface are named as surface topography. The mineral topography has been demostrated to play an important role in the dissolution rate and mechansims. Therefore, KIMERA gathers a list of commands as complete as possible to create topographical features. Indeed, there are several ways to obtain the same simulation system.
+***
+> --(***) All the commands listed here are not considered if system exporation from a previous simulation is done
+***
 
-The resulting [simulation box](https://github.com/hegoimanzano/KIMERA/wiki/A.-Simulation-box) of the previous step of  is modified, removing or adding regions of atoms to create the s
+All the possible features you can find in a mineral surface are named as surface topography. The mineral topography has been demostrated to play an important role in the dissolution rate and mechanims. Therefore, KIMERA gathers a list of commands as complete as possible to create topographical features. Indeed, there are several ways to obtain the same simulation system.
+
+The resulting [simulation box](https://github.com/hegoimanzano/KIMERA/wiki/A.-Simulation-box) of the previous step is modified by removing or adding regions of atoms to create the desired morphology and system shape.
+
+There are two ways of performing the changes:
+
+1- By aiming the geometric position.
+
+For example if we want to remove form our system a cube, we introduce the following command:
+
+    REMOVE_CUBE                         (double)x    (double)y    (double)z    (double)side
+
+or if we had it previously removed, we introduce next command to recover it
+
+    ADD_CUBE                            (double)x    (double)y    (double)z    (double)side
+
+Additionally, we can set the cube as insoluble
+
+    DEFINE_INSOLUBLE_CUBE               (double)x    (double)y    (double)z    (double)side
+
+For the moment, KIMERA has these commands available for cubes, spheres, ellipsoids and planes:
+
+    ADD_SPHERE                          (double)x    (double)y    (double)z    (double)radius 
+    REMOVE_SPHERE                       (double)x    (double)y    (double)z    (double)radius 
+    DEFINE_INSOLUBLE_SPHERE             (double)x    (double)y    (double)z    (double)radius 
+
+    ADD_ELLIPSOID                       (double)x    (double)y    (double)z    (double)radiusx     (double)radiusy    (double)radiusz
+    REMOVE_ELLIPSOID                    (double)x    (double)y    (double)z    (double)radiusx     (double)radiusy    (double)radiusz
+    DEFINE_INSOLUBLE_ELLIPSOID          (double)x    (double)y    (double)z    (double)radiusx     (double)radiusy    (double)radiusz
+
+Note that the ellipsoid and sphere cases can be also described by using the [ellipsoid general equation](https://math.stackexchange.com/questions/2278261/formula-for-an-ellipsoid)
+Ax^2+By^2+Cz^2+Dxy+Exz+Fyz+Gx+Hy+Jz+K<1 (Indeed the previous commands does not manage to represent rotated ellipsoids).
+
+    ADD_GENERAL_ELLIPSOID               (double)A    (double)B    (double)C    (double)D    (double)E   (double)F   (double)G   (double)H   (double)J   (double)K
+    REMOVE_GENERAL_ELLIPSOID            (double)A    (double)B    (double)C    (double)D    (double)E   (double)F   (double)G   (double)H   (double)J   (double)K    
+    DEFINE_INSOLUBLE_GENERAL_ELLIPSOID  (double)A    (double)B    (double)C    (double)D    (double)E   (double)F   (double)G   (double)H   (double)J   (double)K 
+
+The planes are defined with the [general equation of a plane](https://portal.tpu.ru/SHARED/k/KONVAL/Sites/English_sites/G/p_Equation_f.htm) Ax+By+Cz+D=0.
+
+    DEFINE_INSOLUBLE_PLANE              (double)A    (double)B    (double)C    (double)D   (double)distance
+    REMOVE_PLANE                        (double)A    (double)B    (double)C    (double)D   (double)distance
+    ADD_PLANE                           (double)A    (double)B    (double)C    (double)D   (double)distance
+
+Here the distance parameter set the thickness of the plane (distance is half the tickness).
+
+> Tip: Geometric tools like [Geodebra3d](https://www.geogebra.org/3d?lang=en) can be very useful to help you to create your system.
+
+2- By aiming the system cells.
+
+
+
+
+
+
+
+
+
+
+ADD_GENERAL_ELLIPSOID               (double)A    (double)B    (double)C    (double)D    (double)E   (double)F   (double)G   (double)H   (double)J   (double)K     --Ax^2+By^2+Cz^2+Dxy+Exz+Fyz+Gx+Hy+Jz+K<1 
+REMOVE_GENERAL_ELLIPSOID            (double)A    (double)B    (double)C    (double)D    (double)E   (double)F   (double)G   (double)H   (double)J   (double)K     --Ax^2+By^2+Cz^2+Dxy+Exz+Fyz+Gx+Hy+Jz+K<1
+DEFINE_INSOLUBLE_GENERAL_ELLIPSOID  (double)A    (double)B    (double)C    (double)D    (double)E   (double)F   (double)G   (double)H   (double)J   (double)K     --Ax^2+By^2+Cz^2+Dxy+Exz+Fyz+Gx+Hy+Jz+K<1
+
+DEFINE_INSOLUBLE_PLANE              (double)A    (double)B    (double)C    (double)D   (double)distance
+REMOVE_PLANE                        (double)A    (double)B    (double)C    (double)D   (double)distance
+ADD_PLANE                           (double)A    (double)B    (double)C    (double)D   (double)distance
+                                                     
+
+
+
 
 In KIMERA we have several commands to create topograpical features as  
 
