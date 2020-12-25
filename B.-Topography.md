@@ -1,3 +1,9 @@
+All the possible features you can find in a mineral surface are named as surface topography. The mineral topography has been demostrated to play an important role in the dissolution rate and mechansims. Therefore, KIMERA gathers a list of commands as complete as possible to create topographical features. Indeed, there are several ways to obtain the same simulation system.
+
+The resulting simulation box of the previous step of []() is modified, removing or adding regions of atoms.
+
+In KIMERA we have several commands to create topograpical features as  
+
 A qué le estamos llamando topo
 
 ### Dislocations 
