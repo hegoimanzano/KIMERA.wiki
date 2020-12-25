@@ -4,7 +4,7 @@ The first step to create your system is to define the parameters of the unit cel
 
 2. The particles of your unit cell can represent actual atoms, or [coarse grains](https://en.wikipedia.org/wiki/Coarse-grained_modeling). 
 
-3. you can define 'phantom positions' inside your unit cell without physical meaining but helping define the [events](https://github.com/hegoimanzano/KIMERA/wiki/D.-Events-definition) of your system. 
+3. You can define 'phantom positions' inside your unit cell without physical meaining but helping define the [events](https://github.com/hegoimanzano/KIMERA/wiki/D.-Events-definition) of your system. 
 
 The commands for defining the unit cell are the following:
 
