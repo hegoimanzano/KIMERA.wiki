@@ -18,21 +18,22 @@ The commands for defining the unit cell are the following:
 
 There are two ways of defining the positions of atoms or particles inside the unit cell.
 
-They can be specified directly in the input file, useful in simple cases like the Kossel crystal:
+1- They can be specified directly in the input file:
 
     POSITION         (text)element       (double)x   (double)y   (double)z    (double)occupancy     --(***)
 
 where the 'occupancy' (number bettwen 0 and 1) represents the likelihood to find that element in that position. 
 
-or they can also be read from external files with a simple xyz format, useful to load experimental crystal structures of mineralogist databases ([AMS](http://rruff.geo.arizona.edu/AMS/amcsd.php), for example):
+2- or they can also be read from external files with a simple xyz format, useful to load experimental crystal structures of mineralogist databases ([AMS](http://rruff.geo.arizona.edu/AMS/amcsd.php), for example):
 
     READ_POSITIONS_FROM_XYZ_FILE       (text)path_xyz_file	   				    --(***)
 
 where 'path_xyz_file' indicates the folder path of the xyz file in your computer. 
 These two ways are complementary, so you can define additional positions to the imported ones of the xyz file. 
 
->Tip: There are some crystallographic structures in which one unit cell position can be occupied by different elements with certain likelihood. This likelihood, named occupancy, is not contemplated in a simple xyz file. Therefore, if the occupancy feature needs to be used, to way to proceed is to introduce them with the `POSITION` command by coping them from the xyz file, but taking into account the occupancy value available in the [cif](https://en.wikipedia.org/wiki/Crystallographic_Information_File) file 
+>Tip: There are some crystallographic structures in which one unit cell position can be occupied by different elements with certain likelihood. This likelihood, named occupancy, is not contemplated in a simple xyz file. Therefore, if the occupancy feature needs to be used, to way to proceed is to introduce them with the `POSITION` command by coping them from the xyz file, but taking into account the occupancy value available in the [cif](https://en.wikipedia.org/wiki/Crystallographic_Information_File) file.
 
+>Tip: The xyz file is a simplification of the cif file. You can usually download both files from the mineralogist database
 
  or with the KIMERA format (to restart jobs or perform multiple simulations with different conditions on the same structure):    
 
