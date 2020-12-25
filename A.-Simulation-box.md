@@ -49,9 +49,11 @@ Usually, dissolution simulations are done in slab models to mimic macroscopic su
 
 >Tip: [Studies of different planes](https://ma.issp.u-tokyo.ac.jp/en/app-post/1788) are possible by  unit cell  transformations with external programs such as [VESTA](https://jp-minerals.org/vesta/en/).
 
-Once our simulation box is defined, we can modify its shape as described in the next section [B. Topography](https://github.com/hegoimanzano/KIMERA/wiki/B.-Topography) or change the constituent particles or atoms, as described in section [B. Topography](https://github.com/hegoimanzano/KIMERA/wiki/B.-Topography)
+Once our simulation box is defined, we can modify its shape as described in the next section [B. Topography](https://github.com/hegoimanzano/KIMERA/wiki/B.-Topography) or change the constituent particles or atoms, as described in section [C. Particle type modifiers](https://github.com/hegoimanzano/KIMERA/wiki/C.-Particle-type-modifiers).
+
 ***
-Apart from th
+
+Apart from the described way to define your simulation system above, KIMERA can read your system directly from a input file in [KIMERA format](). The format of KIMERA can be found in this wiki, or in the 'instructions/' folder of this repository
 
 
 
