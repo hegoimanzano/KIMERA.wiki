@@ -33,18 +33,24 @@ These two ways are complementary, so you can define additional positions to the 
 
 >Tip: There are some crystallographic structures in which one unit cell position can be occupied by different elements with certain likelihood. This likelihood, named occupancy, is not contemplated in a simple xyz file. Therefore, if the occupancy feature needs to be used, to way to proceed is to introduce them with the `POSITION` command by coping them from the xyz file, but taking into account the occupancy value available in the [cif](https://en.wikipedia.org/wiki/Crystallographic_Information_File) file.
 
->Tip: The xyz file is a simplification of the cif file. You can usually download both files from the mineralogist database
+>Tip: The xyz file is a simplification of the cif file. You can usually download both files from the mineralogist database, or at least the cif one. There are tools, like [VESTA](https://jp-minerals.org/vesta/en/) program that allows you to transform your cif file into a xyz file.
+
+Once we have the unit cell with the positions defined, we replicate it in the three space directions
+
+    DIMENSION_A                        (int)				--(**)
+    DIMENSION_B                        (int)				--(**)
+    DIMENSION_C                        (int)				--(**)
+
+
+
+
 
  or with the KIMERA format (to restart jobs or perform multiple simulations with different conditions on the same structure):    
 
     READ_POSITIONS_FROM_XYZ_FILE       (text)path_xyz_file
     READ_SYSTEM_FROM_KIMERA_FILE       (text)path_kimera_file
 
-Then simulation box replicating the cell
 
-    DIMENSION_A                        (int)				--(**)
-    DIMENSION_B                        (int)				--(**)
-    DIMENSION_C                        (int)				--(**)
 
 Normally, dissolution simulations are done in slab models to mimic macroscopic surfaces, i.e. with periodic boundary conditions in x and y, making the reactive surface perpendicular to the z axis. In other cases we may want to simulate particles, and no Nevertheless, if part KIMERA is flexible,
 
