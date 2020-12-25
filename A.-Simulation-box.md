@@ -51,33 +51,3 @@ Usually, dissolution simulations are done in slab models to mimic macroscopic su
 
 Once our simulation box is defined, we can modify its shape as described in the next section [B. Topography](https://github.com/hegoimanzano/KIMERA/wiki/B.-Topography) or change the constituent particles or atoms, as described in section [C. Particle type modifiers](https://github.com/hegoimanzano/KIMERA/wiki/C.-Particle-type-modifiers).
 
-
-
-
-
-
-***
-
-Apart from the described way to define your simulation system above, KIMERA can read your system directly from a input file in [KIMERA format](https://github.com/hegoimanzano/KIMERA/wiki/KIMERA-format). The format of KIMERA can be found in this wiki, or in the 'instructions/KIMERA_format.txt' in this repository.
-
-This feature allows the user to benefit from the simulation system of a previous simulation.
-
-
- Nevertheless, if part KIMERA is flexible,
-
-
-
-
- or with the KIMERA format (to restart jobs or perform multiple simulations with different conditions on the same structure):    
-
-    READ_POSITIONS_FROM_XYZ_FILE       (text)path_xyz_file
-    READ_SYSTEM_FROM_KIMERA_FILE       (text)path_kimera_file
-
-
-
-Normally, dissolution simulations are done in slab models to mimic macroscopic surfaces, i.e. with periodic boundary conditions in x and y, making the reactive surface perpendicular to the z axis. In other cases we may want to simulate particles, and no Nevertheless, if part KIMERA is flexible,
-
-This command will be moved to CELL
-
-     PERIODICITY                         (optional)A  (optional)B  (optional)C
-
