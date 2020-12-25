@@ -28,4 +28,7 @@ Seeds for the random processes. Seed simulation is the seed for KMC and seed box
     SEED_SIMULATION                     (int)                   ---PARALLELIZE_SIMULATION & SEED_SIMULATION incompatible---     --(*)
 
 
-DISNTANCE ACCURACY
+
+
+     DISTANCE_ACCURACY                   (double)                 --- distance threshold to group neighbours in a sligh diferent distance. 
+
