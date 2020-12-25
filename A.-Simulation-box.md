@@ -24,7 +24,7 @@ There are two ways of defining the positions of atoms or particles inside the un
 
 where the 'occupancy' (number bettwen 0 and 1) represents the likelihood to find that element in that position. 
 
-2- or they can also be read from external files with a simple xyz format, useful to load experimental crystal structures of mineralogist databases ([AMS](http://rruff.geo.arizona.edu/AMS/amcsd.php), for example):
+2- Or they can also be read from external files with a simple xyz format, useful to load experimental crystal structures of mineralogist databases ([AMS](http://rruff.geo.arizona.edu/AMS/amcsd.php), for example):
 
     READ_POSITIONS_FROM_XYZ_FILE       (text)path_xyz_file	   				    --(***)
 
@@ -41,6 +41,18 @@ Once we have the unit cell with the positions defined, we replicate it in the th
     DIMENSION_B                        (int)				--(**)
     DIMENSION_C                        (int)				--(**)
 
+We can consider the resulting simulation box to have periodicity in any of the three space directions, which is known as eriodic boundary conditions (PBC). 
+
+    PERIODICITY                         (optional)A  (optional)B  (optional)C
+
+Usually, dissolution simulations are done in slab models to mimic macroscopic surfaces, i.e. with periodic boundary conditions (PBC) in x and y, making the reactive surface perpendicular to the z axis. In other cases we may want to simulate particles, so PBC are not considered.
+
+>Tip: [Studies of different planes](https://ma.issp.u-tokyo.ac.jp/en/app-post/1788) are possible by  unit cell  transformations with external programs such as [VESTA](https://jp-minerals.org/vesta/en/).
+
+
+
+
+ Nevertheless, if part KIMERA is flexible,
 
 
 
@@ -58,6 +70,3 @@ This command will be moved to CELL
 
      PERIODICITY                         (optional)A  (optional)B  (optional)C
 
-To be moved
-
-     DISTANCE_ACCURACY                   (double)                 --- distance threshold to group neighbours in a sligh diferent distance. 
