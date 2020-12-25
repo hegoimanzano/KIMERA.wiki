@@ -1,4 +1,4 @@
-The first step to create your system is to define the parameters of the unit cell. The unit cell can correspond to a real mineral, like quartz, or to a theorical one, like a [Kossel crystal](https://en.wikipedia.org/wiki/Terrace_ledge_kink_model). Two points can be noted. 
+The first step to create your system is to define the parameters of the unit cell. The unit cell can correspond to a real mineral, like quartz, or to a theorical one, like a [Kossel crystal](https://en.wikipedia.org/wiki/Terrace_ledge_kink_model). Three considerations can be highlighted. 
 
 1. You can define as unit cell, a supercell consisting of several unit cells, or even the hole system. As we will see in section [Events definition](https://github.com/hegoimanzano/KIMERA/wiki/D.-Events-definition), this will give more versatility to your simulation, but the program performance is greatly reduced.  
 
