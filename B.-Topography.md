@@ -22,7 +22,7 @@ Additionally, we can set the cube as insoluble
 
     DEFINE_INSOLUBLE_CUBE               (double)x    (double)y    (double)z    (double)side
 
-For the moment, KIMERA has these commands available for cubes, spheres, ellipsoids and planes:
+For the moment, KIMERA has these commands available for cubes, spheres, ellipsoids, planes:
 
     ADD_SPHERE                          (double)x    (double)y    (double)z    (double)radius 
     REMOVE_SPHERE                       (double)x    (double)y    (double)z    (double)radius 
@@ -69,6 +69,10 @@ The changes are produced in the cells of the system. These commands only allow c
 
 Note that in all the cases, the `pos_cell` goes from 0 to `DIMENSION_A`-1, `DIMENSION_B`-1 and `DIMENSION_C`-1 respectively. 
 
+
+###Dislocations
+
+Special mention is given to this topographical feature because it has been experimentally observed that these spots are more reactive than 
 ***
 
 
