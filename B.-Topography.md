@@ -67,7 +67,7 @@ The changes are produced in the cells of the system. These commands only allow c
     ADD_CELL                            (int)pos_cell_a   (int)pos_cell_b   (int)pos_cell_c                                      
     REMOVE_CELL                         (int)pos_cell_a   (int)pos_cell_b   (int)pos_cell_c                                      
 
-Note that in all the cases, the `pos_cell` goes from 0 to `DIMENSION_A-1`, `DIMENSION_B-1` and `DIMENSION_C-1` respectively. 
+Note that in all the cases, the `pos_cell` goes from 0 to `DIMENSION_A`-1, `DIMENSION_B`-1 and `DIMENSION_C`-1 respectively. 
 
 ***
 
