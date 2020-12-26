@@ -8,7 +8,7 @@ The resulting [simulation box](https://github.com/hegoimanzano/KIMERA/wiki/A.-Si
 
 There are two ways of performing the changes:
 
-1- By aiming the geometric position.
+**1-** By aiming the geometric position.
 
 For example if we want to remove form our system a cube, we introduce the following command:
 
@@ -49,7 +49,7 @@ Here the distance parameter set the thickness of the plane (distance is half the
 
 > Tip: Geometric tools like [Geodebra3d](https://www.geogebra.org/3d?lang=en) can be very useful to help you to create your system.
 
-2- By aiming the system cells.
+**2-** By aiming the system cells.
 The changes are produced in the cells of the system. These commands only allow changes in specific cells, or plane of cells: 
 
     DEFINE_AB_INSOLUBLE_CELLS           (int)pos_cell_a   (int)pos_cell_b   (int)pos_cell_c   (int)length_a   (int)length_b      
@@ -78,7 +78,7 @@ This same approximation is considered in KIMERA and the commands that refers to 
 
 Same as before, we can define a dislocation by aiming the geometric position, or by aiming the system cells:
 
-1- By aiming the geometric position.
+**1-** By aiming the geometric position.
 
 It allows a more complete definition since the angle respect to the axes can be defined, and the dislocation radius can be different than a unit cell multiple.
 
@@ -96,7 +96,7 @@ It allows a more complete definition since the angle respect to the axes can be 
   
 Two optional lines control the length of the dislocation, where does it start and where does it end, and the angle respect to the axes. 
 
-2- By aiming the system cells.
+**2-** By aiming the system cells.
 
 Same commands as before can be used to remove atoms linearly and define a dislocation but the inclination is lo longer available. They can be only defined along a, b and c directions. 
 
