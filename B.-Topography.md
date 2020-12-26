@@ -70,9 +70,22 @@ The changes are produced in the cells of the system. These commands only allow c
 Note that in all the cases, the `pos_cell` goes from 0 to `DIMENSION_A`-1, `DIMENSION_B`-1 and `DIMENSION_C`-1 respectively. 
 
 
-###Dislocations
+### Dislocations
 
-Special mention is given to this topographical feature because it has been experimentally observed that these spots are more reactive than 
+Special mention is given to this topographical feature because it has been experimentally observed that they play a key role in the dissolution rate and dissolution mechanisms. [Dislocations](https://www.nde-ed.org/EducationResources/CommunityCollege/Materials/Structure/linear_defects.htm) can be screw or edge. Both types of dislocations are usually represented in the bibliography by considering a lineal defect where a line of atoms is removed. This approximation accounts that the energy bond in this spots are so weaken that can be neglectible.
+
+This same approximation is considered in KIMERA and the commands that refers to a dislocation produce particles changes linearly.
+
+Same as before, we can define a dislocation by aiming the geometric position, or by aiming the system cells:
+
+1- By aiming the geometric position.
+
+permite una definicion mas completa pq angulo y radio mejor definido
+
+
+
+
+
 ***
 
 
