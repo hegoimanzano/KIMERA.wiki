@@ -22,7 +22,7 @@ Additionally, we can set the cube as insoluble
 
     DEFINE_INSOLUBLE_CUBE               (double)x    (double)y    (double)z    (double)side
 
-For the moment, KIMERA has these commands available for cubes, spheres, ellipsoids, planes:
+For the moment, KIMERA has these commands available for cubes, spheres, ellipsoids, and planes:
 
     ADD_SPHERE                          (double)x    (double)y    (double)z    (double)radius 
     REMOVE_SPHERE                       (double)x    (double)y    (double)z    (double)radius 
@@ -80,42 +80,7 @@ Same as before, we can define a dislocation by aiming the geometric position, or
 
 1- By aiming the geometric position.
 
-permite una definicion mas completa pq angulo y radio mejor definido
-
-
-
-
-
-***
-
-
-
-
-
-
-ADD_GENERAL_ELLIPSOID               (double)A    (double)B    (double)C    (double)D    (double)E   (double)F   (double)G   (double)H   (double)J   (double)K     --Ax^2+By^2+Cz^2+Dxy+Exz+Fyz+Gx+Hy+Jz+K<1 
-REMOVE_GENERAL_ELLIPSOID            (double)A    (double)B    (double)C    (double)D    (double)E   (double)F   (double)G   (double)H   (double)J   (double)K     --Ax^2+By^2+Cz^2+Dxy+Exz+Fyz+Gx+Hy+Jz+K<1
-DEFINE_INSOLUBLE_GENERAL_ELLIPSOID  (double)A    (double)B    (double)C    (double)D    (double)E   (double)F   (double)G   (double)H   (double)J   (double)K     --Ax^2+By^2+Cz^2+Dxy+Exz+Fyz+Gx+Hy+Jz+K<1
-
-DEFINE_INSOLUBLE_PLANE              (double)A    (double)B    (double)C    (double)D   (double)distance
-REMOVE_PLANE                        (double)A    (double)B    (double)C    (double)D   (double)distance
-ADD_PLANE                           (double)A    (double)B    (double)C    (double)D   (double)distance
-                                                     
-
-
-
-
-In KIMERA we have several commands to create topograpical features as  
-
-A qué le estamos llamando topo
-
-### Dislocations 
-
-From dissolution theory, we know that dislocations play a key role in the dissolution rate and dissolution mechanism. In KIMERA, the dislocations are represented as...
-Dislocations can be set in the xy, xz, or yz planes.
-
-For each dislocation, the position in the surface must be given, and the radius.
-Two optional lines control the length of the dislocation, where does it start and where does it end (which must be the surface or another dislocation)
+It allows a more complete definition since the angle respect to the axes can be defined, and the dislocation radius can be different than a unit cell multiple.
 
     ADD_XY_DISLOCATION                   (double)x    (double)y   (double)radius     
     (optional line) FROM_Z_TO_Z          (double)bot_z       (double)top_z 
@@ -129,28 +94,14 @@ Two optional lines control the length of the dislocation, where does it start an
     (optional line) FROM_X_TO_X          (double)bot_x       (double)top_x
     (optional line) ANGLE_YX_ANGLE_ZX    (double)angle_yx    (double)angle_zx
   
-The topography can be built using several shapes.                                             
-    
-    ADD_CUBE                            (double)x    (double)y    (double)z    (double)side       
-    REMOVE_CUBE                         (double)x    (double)y    (double)z    (double)side
-    DEFINE_INSOLUBLE_CUBE               (double)x    (double)y    (double)z    (double)side
+Two optional lines control the length of the dislocation, where does it start and where does it end, and the angle respect to the axes. 
 
-    ADD_SPHERE                          (double)x    (double)y    (double)z    (double)radius 
-    REMOVE_SPHERE                       (double)x    (double)y    (double)z    (double)radius 
-    DEFINE_INSOLUBLE_SPHERE             (double)x    (double)y    (double)z    (double)radius 
+2- By aiming the system cells.
 
-    ADD_ELLIPSOID                       (double)x    (double)y    (double)z    (double)radiusx     (double)radiusy    (double)radiusz
-    REMOVE_ELLIPSOID                    (double)x    (double)y    (double)z    (double)radiusx     (double)radiusy    (double)radiusz
-    DEFINE_INSOLUBLE_ELLIPSOID          (double)x    (double)y    (double)z    (double)radiusx     (double)radiusy    (double)radiusz
+Same commands as before can be used to remove atoms linearly and define a dislocation but the inclination is lo longer available. They can be only defined along a, b and c directions. 
 
-    ADD_GENERAL_ELLIPSOID               (double)A    (double)B    (double)C    (double)D    (double)E   (double)F   (double)G   (double)H   (double)J   (double)K     --Ax^2+By^2+Cz^2+Dxy+Exz+Fyz+Gx+Hy+Jz+K<1 
-    REMOVE_GENERAL_ELLIPSOID            (double)A    (double)B    (double)C    (double)D    (double)E   (double)F   (double)G   (double)H   (double)J   (double)K     --Ax^2+By^2+Cz^2+Dxy+Exz+Fyz+Gx+Hy+Jz+K<1
-    DEFINE_INSOLUBLE_GENERAL_ELLIPSOID  (double)A    (double)B    (double)C    (double)D    (double)E   (double)F   (double)G   (double)H   (double)J   (double)K     --Ax^2+By^2+Cz^2+Dxy+Exz+Fyz+Gx+Hy+Jz+K<1
+    REMOVE_AB_PLANE_BY_CELLS            (int)pos_cell_a   (int)pos_cell_b   (int)pos_cell_c   (int)length_a   (int)length_b                                             
+    REMOVE_BC_PLANE_BY_CELLS            (int)pos_cell_a   (int)pos_cell_b   (int)pos_cell_c   (int)length_b   (int)length_c                                             
+    REMOVE_AC_PLANE_BY_CELLS            (int)pos_cell_a   (int)pos_cell_b   (int)pos_cell_c   (int)length_a   (int)length_c  
 
-
-Define insoluble planes. General plane equation and the distance gives the width (half por arriba y half por abajo) This can be used to XXXX or xxxx: 
-
-    DEFINE_INSOLUBLE_PLANE              (double)A    (double)B    (double)C    (double)D   (double)distance
-    DEFINE_SOLUBLE_PLANE                (double)A    (double)B    (double)C    (double)D   (double)distance  DUPLICADO!!
-    REMOVE_PLANE                        (double)A    (double)B    (double)C    (double)D   (double)distance
-    ADD_PLANE                           (double)A    (doubl
+***
