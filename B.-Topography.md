@@ -161,4 +161,4 @@ All the previous commands can be used selectively targeting atoms or particles o
     ADD_CELL_TO_TYPE                                (text)atom_type  (int)pos_cell_a   (int)pos_cell_b   (int)pos_cell_c
     REMOVE_CELL_TO_TYPE                             (text)atom_type  (int)pos_cell_a   (int)pos_cell_b   (int)pos_cell_c
 
-In addtion to change the topography and shape of our system, we can perform changes in the type of atoms in our system, as we will see in the [next section]().
+In addtion to change the topography and shape of our system, we can perform changes in the type of atoms in our system, as we will see in the [next section](https://github.com/hegoimanzano/KIMERA/wiki/C.-Particle-type-modifiers).
