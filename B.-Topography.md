@@ -72,7 +72,7 @@ Note that in all the cases, the `pos_cell` goes from 0 to `DIMENSION_A`-1, `DIME
 
 ### Dislocations
 
-Special mention is given to this topographical feature because it has been experimentally observed that they play a key role in the dissolution rate and dissolution mechanisms. [Dislocations](https://www.nde-ed.org/EducationResources/CommunityCollege/Materials/Structure/linear_defects.htm) can be screw or edge. Both types of dislocations are usually represented in the bibliography by considering a lineal defect where a line of atoms is removed. This approximation accounts that the energy bond in this spots are so weaken that can be neglectible.
+Special mention is given to this topographical feature because it has been experimentally observed that they play a key role in the dissolution rate and dissolution mechanisms. [Dislocations](https://www.nde-ed.org/EducationResources/CommunityCollege/Materials/Structure/linear_defects.htm) can be screw or edge. Both types of dislocations are usually represented in the bibliography by considering a lineal defect where a line of atoms is removed. This approximation accounts that the energy bond in this spots are so weaken that can be neglectible. A finer approximation can be done in KIMERA, as we will explain in [Events definition section]()
 
 This same approximation is considered in KIMERA and the commands that refers to a dislocation produce particles changes linearly.
 
