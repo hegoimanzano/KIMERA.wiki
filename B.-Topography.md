@@ -108,7 +108,7 @@ Same commands as before can be used to remove atoms linearly and define a disloc
 
 ### Selective Topography
 
-All the previous commands can be used selectively to add or remove atoms or particles of certain type. They are identical to the previous ones, but they have the `TO_TYPE` usarname and an addition input parameter with the target type.
+All the previous commands can be used selectively targeting atoms or particles of certain type. They are identical to the previous ones, but they have the `TO_TYPE` usarname and an addition input parameter with the target type.
 
 **1-** By aiming the geometric position.
 
